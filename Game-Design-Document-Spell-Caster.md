@@ -16,5 +16,8 @@
 # 3. Team-Organisation 
 [Team-Name + Logo]
 * **Robin Günter:** Project Lead/ Programmer/ Game Design
+* * gggg
 * **Leon Bißdorf:** Program Lead
 * **Cristina Nichita:** Programmer
+* **Christine Kehr:** Artist Lead
+* **Tim Rantzau:** Game Design Lead
