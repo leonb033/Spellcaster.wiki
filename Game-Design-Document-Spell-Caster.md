@@ -17,11 +17,18 @@
 [Team-Name + Logo]
 * **Robin Günter:** Project Lead/ Programmer/ Game Design
 * * Martikelnr.: 11014686
+* * Mail: rgausw@gmail.com
 * **Leon Bißdorf:** Program Lead
 * * Martikelnr.: 11014760
+* * Mail: leon.bissdorf@protonmail.com
 * **Cristina Nichita:** Programmer
 * * Martikelnr.: 11014629
+* * Mail: c.nichita@web.de
 * **Christine Kehr:** Artist Lead
 * * Martikelnr.: 11015216
+* * Mail: christine.kehr@gmx.net
 * **Tim Rantzau:** Game Design Lead
 * * Martikelnr.: 11015618
+* * Mail: tim.rantzau2111@gmail.com
+![grafik](https://user-images.githubusercontent.com/79582412/214650477-c80fc3be-b33d-4e4a-806f-d0ea6cf73f5a.png)
+ 
