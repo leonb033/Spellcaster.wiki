@@ -1,11 +1,11 @@
-# Allgemeine Informationen 
+# 1. Allgemeine Informationen 
 * Projektarbeit 4
 * SRH Hochschule Heidelberg 
 * Fakultät für Information, Medien und Design 
 * Studiengang: Virtuelle Realitäten 
 * Prüfende: Christoph Hahn, Jennifer Weber 
 
-# Zeitplan Projektarbeit 4
+# 2. Zeitplan Projektarbeit 4
 * **17.10:** Ideenfindung und Gruppenfindung
 * **27.10:** Pitch-Präsentation
 * **06.02:** Alpha Test
