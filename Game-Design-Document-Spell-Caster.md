@@ -12,3 +12,9 @@
 * **20.02:** Beta Test
 * **10.03:** Abgabe Projekt, Berichte und itch.io-Seite
 * **18.03:** Werkschau und Präsentation 
+
+# 3. Team-Organisation 
+[Team-Name + Logo]
+* **Robin Günter:** Project Lead/ Programmer/ Game Design
+* **Leon Bißdorf:** Program Lead
+* **Cristina Nichita:** Programmer
