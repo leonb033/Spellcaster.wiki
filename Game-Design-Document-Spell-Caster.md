@@ -4,3 +4,11 @@
 * Fakultät für Information, Medien und Design 
 * Studiengang: Virtuelle Realitäten 
 * Prüfende: Christoph Hahn, Jennifer Weber 
+
+# Zeitplan Projektarbeit 4
+* **17.10:** Ideenfindung und Gruppenfindung
+* **27.10:** Pitch-Präsentation
+* **06.02:** Alpha Test
+* **20.02:** Beta Test
+* **10.03:** Abgabe Projekt, Berichte und itch.io-Seite
+* **18.03:** Werkschau und Präsentation 
