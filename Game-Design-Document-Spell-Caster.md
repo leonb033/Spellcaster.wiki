@@ -16,12 +16,12 @@
 # 3. Team-Organisation 
 [Team-Name + Logo]
 * **Robin Günter:** Project Lead/ Programmer/ Game Design
- * Martikelnr.: 11014686
+* * Martikelnr.: 11014686
 * **Leon Bißdorf:** Program Lead
- * Martikelnr.: 11014760
+* * Martikelnr.: 11014760
 * **Cristina Nichita:** Programmer
- * Martikelnr.: 11014629
+* * Martikelnr.: 11014629
 * **Christine Kehr:** Artist Lead
- * Martikelnr.: 11015216
+* * Martikelnr.: 11015216
 * **Tim Rantzau:** Game Design Lead
- * Martikelnr.: 11015618
+* * Martikelnr.: 11015618
