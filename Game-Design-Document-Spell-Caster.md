@@ -150,4 +150,15 @@ Unter den Fähigkeiten, die der Spieler aufweisen muss, ist Lernbereitschaft. Oh
 
 Die ausgewählten Lerninhalte sind speziell für junge Schüler ausgelegt. Die zu lernenden Begriffe werden nicht in einem komplexen Kontext dargestellt, sondern in einer simplen Umgebung, die die Neugier aufs Erkunden und Lernen eines Grundschülers weckt. Das Lernen neuer Wörter und deren richtigen Schreibweise ist Voraussetzung, um das Spiel bis zum Ende durchspielen zu können.  
 
-Der Vorteil an Lernen mit Videospielen ist, dass die Grundschüler ein Computer nicht als ein Werkzeug zum Lernen betrachten, sondern als ein Spielzeug. Somit hat man leichten Zugriff zu den Interessen und der Neugier der Zielgruppe.  
+Der Vorteil an Lernen mit Videospielen ist, dass die Grundschüler ein Computer nicht als ein Werkzeug zum Lernen betrachten, sondern als ein Spielzeug. Somit hat man leichten Zugriff zu den Interessen und der Neugier der Zielgruppe.
+
+# 10. Lerninhalte 
+Das primäre Lernziel des Spiels ist das Erlernen der deutschen Sprache. Das Spiel soll jedoch den Spielenden auch andere Themen wie logisches Denken, strategisches Handeln, Kreativität sowie Allgemeinwissen den Spielenden vermitteln und diese Fähigkeiten fördern.
+
+Deutsch wird weltweit von circa 185 Millionen Menschen als Mutter- oder Fremdsprache gesprochen und es ist die meistgesprochene Muttersprache in der
+EU. Im Lehrplan der Grundschulen liegt der Fokus vor allem auf der korrekten Ausprache der einzelnen Wörter. Erst in den weiterführenden Klassen kommen Grammatik hinzu. Doch ohne ausführliche Kenntnisse zum Vokabular kann diese nicht angewendet werden. Daher möchten wir Kindern die Möglichkeit geben, mit Spell Caster die deutsche Sprache spielerisch zu erlernen. Dazu bieten wir den Spielenden verschiedene Lösungswege für die einzelnen Level, wofür unterschiedliches Vokabular vorausgesetzt wird. So wird ein intrinsischer Anreiz für das Erlernen und Anwenden von Fremdwörtern geschaffen. Nachdem
+ein Wort erstmalig im Spiel vorkam, kann im ingame Wörterbuch eine Begriffserklärung auf Deutsch sowie eine Übersetzung in der Muttersprache des Spielers angezeigt werden. Alle Begriffe werden vertont, sodass die Spielenden sich neben Rechtschreibung auch die Aussprache der Wörter aneignen können. Außerdem kann der Spieler die verschiedenen Konjugationen erlernter Verben im Wörterbuch nachschlagen.
+
+Um die einzelnen Level erfolgreich abzuschließen, muss der Spieler verschiedene Rätsel lösen. Dabei müssen beispielsweise Items im Inventar miteinander kombiniert werden. Es können jedoch auch Items mit „Zaubersprüchen“ manipuliert werden. Dazu muss der Spieler die richtigen Fremdwörter kennen, sodass der gewünschte Effekt erzielt wird. So wird zusätzlich zum Erlernen der deutschen Sprache auch das logische Denken geschult. Außerdem wird beim Leveldesign darauf geachtet, dass jedes Rätsel über mehrere Lösungswege verfügt. So erhält die Lösung eines Rätsels besondere Bedeutung für den Spieler, da nicht die einzig mögliche Lösung gefunden wurde, sondern die Kreativität des Spielers zum Erfolg geführt hat.
+
+
