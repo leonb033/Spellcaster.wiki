@@ -130,4 +130,13 @@ Map - Aktuelle Version:
 * Charakteristisch sind ein einfaches Steuerungs-Schema, 2D-Grafiken, ein Inventarsystem und diverse teilweise knifflige Rätsel-Mechaniken.
 * Auf Plattformen wie Steam verbuchen namhafte Games aus dem Genre immer noch hohe Spielerzahlen. Jährlich werden unzählige Point-and-Click-Adventures veröffentlicht.   
  
-        
+## 8.3. Plattform 
+* Mobile Android und Windows 
+
+# 9. Zielgruppe 
+Vorgabe der Hochschule ist es ein Serious Games, XR-Simulationen, Edutainment- oder Mixed-Reality Anwendungen zu entwickeln. Wir haben uns dafür entschieden, ein Vokabel-Lernspiel zu entwerfen, um Kindern im Grundschulalter die deutsche Sprache näher zu bringen. Dabei wichtig zu erwähnen ist, dass
+das Spiel speziell für Kinder entwickelt wird, die eine andere Muttersprache haben als Deutsch. Unser Spiel namens soll den jungen Spielern nicht nur visuell ansprechen, sondern auch leicht zu bedienen sein. Die wichtigste Eigenschaft ist jedoch das Lernen. Das Lernen der deutschen Sprache, sowohl in der Aussprache als auch in der richtigen Schreibweise, ist der Fokus unseres Projekts.
+
+Das Spiel darf keine kinderabschreckenden Eigenschaften, wie zum Beispiel Blut, Drogen, Waffen, Töten etc., aufweisen. Zudem soll es die Kreativität und kognitive Kompetenzen fördern und schulen. Die Spieler sollen Spaß daran entwickeln, neue Informationen zu erhalten, verarbeiten und anzuwenden. 
+
+         
