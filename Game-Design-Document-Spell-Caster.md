@@ -66,6 +66,17 @@ Spell Caster ist ein Point-and-Click-Adventure mit Fantasy-Setting und soll Nutz
 ![grafik](https://user-images.githubusercontent.com/79582412/214814808-31c33f28-aa43-4495-a1ac-0c741e3f964d.png)
 
 ## 6.2. USP
-Ein Point-and-Click-Adventure an sich ist nicht wirklich etwas Besonderes. Auch nicht in der Kombination mit Fantasy-Elementen. Die Einzigartigkeit von Spell Caster ist es, Lerninhalte mithilfe der für das Point-and-Click-Genre üblichen Mechaniken spielerisch zu vermitteln. Die meisten digitalen Anwendungen zum Erlernen einer Fremdsprache beziehungsweise der Erweiterung des Wortschatzes sind reine Lernspiele oder ein einfacher Vokabel-Trainer. Wir wollen hingegen dem Nutzer ein Game mit einer spannenden Story und Mechaniken bieten und gleichzeitig Edutainment-Aspekte einzustreuen. Bei Spell Caster soll es Spaß machen, die deutschen Wörter zu erlernen.      
+Ein Point-and-Click-Adventure an sich ist nicht wirklich etwas Besonderes. Auch nicht in der Kombination mit Fantasy-Elementen. Die Einzigartigkeit von Spell Caster ist es, Lerninhalte mithilfe der für das Point-and-Click-Genre üblichen Mechaniken spielerisch zu vermitteln. Die meisten digitalen Anwendungen zum Erlernen einer Fremdsprache beziehungsweise der Erweiterung des Wortschatzes sind reine Lernspiele oder ein einfacher Vokabel-Trainer. Wir wollen hingegen dem Nutzer ein Game mit einer spannenden Story und Mechaniken bieten und gleichzeitig Edutainment-Aspekte einstreuen. Bei Spell Caster soll es Spaß machen, die deutschen Wörter zu erlernen. 
 
+# 7. Gameplay
+## 7.1. Steuerung 
+Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Auf dem PC kann der Spieler das gesamte Interface sowie das Gameplay mithilfe einer Maus bedienen beziehungsweise bestreiten. Durch dieses einfache Steuerungs-Schema soll das Game schnell bedient werden können, auch beispielsweise von Nutzern, die in ihrer Motorik und Bewegung eingeschränkt sind. Auf dem Smartphone erfolgt die Steuerung mithilfe von Druck- und Wisch-Bewegungen.  
+
+## 7.2. Spielmechaniken      
+* Durch Klicken oder Tippen auf den Bildschirm bewegt sich der Charakter an die entsprechende Stelle.
+* Bestimmte, hervorgehobene Objekte in den Leveln können in das Inventar des Spielers aufgenommen. Mit anderen kann ausschließlich interagieren werden.
+* Items können innerhalb des Inventars bewegt und miteinander kombiniert werden. Dazu müssen die entsprechenden Items per Drag-and-Drop-Prinzip übereinander gelegt werden. Jedes Item besitzt eine Beschreibung. 
+* Items aus dem Inventar können in der Spielwelt mit passenden Objekten interagieren und diese manipulieren.
+* Der Begleiter des Spielers, die Fee, kann bei Bedarf Tipps zur Lösung der Rätsel geben. Hierzu muss nur ein Button der UI gedrückt werden und eine Textbox erscheint. Dies kommt vor allem Nutzern mit kognitiven Einschränkungen zugute.
+* Über die UI kann auf das sogenannte Zauberbuch zugegriffen werden. In diesem werden sämtliche Vokabeln des Levels mit Übersetzungen eingetragen. Dieses Glossar füllt sich im Spielverlauf immer weiter. Außerdem werden alle Zaubersprüche sowie aktuelle Missionsziele hier vermerkt.       
         
