@@ -172,5 +172,12 @@ Um die einzelnen Level erfolgreich abzuschließen, muss der Spieler verschiedene
 ## 11.2. Style
 Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, wie Hilda oder Rick & Morty.
 
-## 11.3. Moodboard
+![grafik](https://user-images.githubusercontent.com/79582412/214908928-3d634305-26a0-4472-97f1-7b88374efd26.png)
+
+![grafik](https://user-images.githubusercontent.com/79582412/214908961-8596f15b-b50f-4e56-ac50-7d50b1534deb.png)
+
+![grafik](https://user-images.githubusercontent.com/79582412/214909012-00923735-d5d9-43f8-9639-a1fc8fa68b4b.png)
+
+## 11.3. Moodboards
+
    
