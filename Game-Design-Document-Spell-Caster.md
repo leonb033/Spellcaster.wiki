@@ -165,7 +165,7 @@ ein Wort erstmalig im Spiel vorkam, kann im ingame Wörterbuch eine Begriffserkl
 
 Um die einzelnen Level erfolgreich abzuschließen, muss der Spieler verschiedene Rätsel lösen. Dabei müssen beispielsweise Items im Inventar miteinander kombiniert werden. Es können jedoch auch Items mit „Zaubersprüchen“ manipuliert werden. Dazu muss der Spieler die richtigen Fremdwörter kennen, sodass der gewünschte Effekt erzielt wird. So wird zusätzlich zum Erlernen der deutschen Sprache auch das logische Denken geschult. Außerdem wird beim Leveldesign darauf geachtet, dass jedes Rätsel über mehrere Lösungswege verfügt. So erhält die Lösung eines Rätsels besondere Bedeutung für den Spieler, da nicht die einzig mögliche Lösung gefunden wurde, sondern die Kreativität des Spielers zum Erfolg geführt hat.
 
-#11. Art
+# 11. Art
 ## 11.1. Farbpalette
 * Die Farben innerhalb des Ödlands sind größtenteils gedeckt, eintönig und in braun bis grau gehalten.
 
