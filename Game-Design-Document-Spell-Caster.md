@@ -200,6 +200,11 @@ Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, w
 * Alle Vokabeln besitzen ihr eigenes Icon.
 
 # 12. UI
+* Sämtliche Schaltfläche sind einzelne Bilddateien und müssen groß genug sein um auch auf dem Smartphone komfortabel genutzt werden zu können.
+* Fenster (Inventar etc.) innerhalb des Spiels sollten minimal gehalten sein, geschlossen werden können sowie so wenig wie möglich vom Bildschirm verdecken.
+
+Das ausgearbeitete UI-Konzept ist unter folgendem Link zu finden: https://jamboard.google.com/d/1STjWkmlEiQu4yusZ1pYeXjLtZJeIQvP0Hhl7KDo7XMY/viewer
+    
 # 13. Assets
 # 14. Code 
 # 15. Level-Design 
