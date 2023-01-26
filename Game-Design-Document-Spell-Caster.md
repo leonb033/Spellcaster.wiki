@@ -108,4 +108,10 @@ Bei den Langalen bemerken der Spieler und das Feenwesen jedoch eine wichtige Sac
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214885675-d4179079-5591-463c-8690-b0f9ef3a94cf.png)
 
+Map – Version 1:
+
+![grafik](https://user-images.githubusercontent.com/79582412/214885958-9aa3feda-08ce-45c4-aa74-96718943e154.png)
+
+
+
         
