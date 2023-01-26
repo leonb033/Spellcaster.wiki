@@ -139,4 +139,15 @@ das Spiel speziell für Kinder entwickelt wird, die eine andere Muttersprache ha
 
 Das Spiel darf keine kinderabschreckenden Eigenschaften, wie zum Beispiel Blut, Drogen, Waffen, Töten etc., aufweisen. Zudem soll es die Kreativität und kognitive Kompetenzen fördern und schulen. Die Spieler sollen Spaß daran entwickeln, neue Informationen zu erhalten, verarbeiten und anzuwenden. 
 
-         
+Die von uns angestrebte Zielgruppe sind junge Schüler im Grundschulalter, zwischen 6 und 10 Jahren. Sie sind aktuell dabei Lesen und Schreiben zu lernen und unser Videospiel soll als Stütze dienen und ihr Verständnis für die deutsche Sprache lehren und fördern. Wir achten beim Entwickeln des Spiels darauf, keine langen Sätze und keine schwierigen Formulierungen zu bilden. Die Wörter und die erzählende Story des Spiels werden farbenfroh und
+mit simplen Formen dargestellt, um junge Schüler anzusprechen und abzuholen.
+
+Das Vorwissen, welches ein Grundschüler mitbringen muss, ist die Bedienung einer Maus am Computer. Unser Spiel ist ein Point-and-Click-Adventure, das bedeutet, jegliche Handlung und Interaktion wird über die Maus gesteuert. Damit sind keine weiteren Vorwissen notwendig, da neues benötigtes Wissen im Spiel beigebracht wird. 
+
+Eine der wichtigsten Fertigkeiten, die die Spieler mitbringen müssen, ist das Lesen. Das Schreiben selbst ist keine Voraussetzung und auch nicht notwendig, um das Spiel spielen zu können, denn das Spiel basiert auf einzelne Wörter und dessen Verständnis, die einem zur Auswahl stehen und nicht ausgeschrieben werden müssen. In einigen Abschnitten wird der Spieler aufgefordert, zwischen mehreren Begriffen mit gleicher Bedeutung, die richtige Schreibweise auszuwählen. Somit ist Schreiben kein Feature in unserem Spiel. 
+
+Unter den Fähigkeiten, die der Spieler aufweisen muss, ist Lernbereitschaft. Ohne den Willen eine neue Sprache zu lernen und die neu erlernten Worte gezielt einzusetzen, kommt man in dem Spiel nicht weit. Dazu ebenfalls nötig ist die Problemlösefähigkeit. Im Verlaufe des Spiels trifft der Spieler auf viele Rätsel und Puzzle, die er zu bewältigen hat. Erhaltene Gegenstände, der ständige Begleiter und die neu gelernten Worte müssen gezielt und überlegt eingesetzt werden, um die Rätselpassagen lösen zu können.
+
+Die ausgewählten Lerninhalte sind speziell für junge Schüler ausgelegt. Die zu lernenden Begriffe werden nicht in einem komplexen Kontext dargestellt, sondern in einer simplen Umgebung, die die Neugier aufs Erkunden und Lernen eines Grundschülers weckt. Das Lernen neuer Wörter und deren richtigen Schreibweise ist Voraussetzung, um das Spiel bis zum Ende durchspielen zu können.  
+
+Der Vorteil an Lernen mit Videospielen ist, dass die Grundschüler ein Computer nicht als ein Werkzeug zum Lernen betrachten, sondern als ein Spielzeug. Somit hat man leichten Zugriff zu den Interessen und der Neugier der Zielgruppe.  
