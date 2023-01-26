@@ -206,5 +206,8 @@ Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, w
 Das ausgearbeitete UI-Konzept ist unter folgendem Link zu finden: https://jamboard.google.com/d/1STjWkmlEiQu4yusZ1pYeXjLtZJeIQvP0Hhl7KDo7XMY/viewer
     
 # 13. Assets
+Die vollständige Asset-Liste ist unter folgendem Link zu finden: https://docs.google.com/spreadsheets/d/1q4rBCkYniMvC7l8lqF0fE-KWo3XZAanHTmsTWL78fOM/edit#gid=0
+
+
 # 14. Code 
 # 15. Level-Design 
