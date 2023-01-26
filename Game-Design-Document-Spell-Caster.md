@@ -185,4 +185,9 @@ Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, w
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214909407-ad5168d3-3275-4d1f-abab-f83a051db65f.png)
 
+## 11.4. Concept Art
+![grafik](https://user-images.githubusercontent.com/79582412/214909839-8efd7d3b-0929-460b-bf82-22eb0339069a.png)
+
+![grafik](https://user-images.githubusercontent.com/79582412/214910125-708ad89c-f8ae-49bc-b8ba-7e1444382e04.png)
+
    
