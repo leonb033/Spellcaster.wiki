@@ -88,5 +88,10 @@ Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Au
 * Zusätzlich können neue Wörter auch in Gesprächen mit NPCs erlernt werden oder sind Teil der Spielwelt.   
 * Auch die verschiedenen Zaubersprüche sind in Deutsch gehalten und stellen Verben dar, die erlernt werden können. 
 * Nach Abschluss eines Levels startet automatisch eine Art von Vokabel-Trainer. In einem Test muss den englischen Wörtern, die im Level erlernt wurden, die korrekte deutsche Übersetzung zugeordnet werden oder andersherum. Erst wen ein „gutes Ergebnis“ (Fehlerquote von unter 20 %) erzielt wurde und die neuen Wörter sattelfest sind, kann in der Story fortgefahren werden. 
-* Auf diesen Trainer kann auch vom Hauptmenü aus zugegriffen werden und so alte Lektionen wiederholt werden.      
+* Auf diesen Trainer kann auch vom Hauptmenü aus zugegriffen werden und so alte Lektionen wiederholt werden. 
+
+# 8. Thematik 
+## 8.1. Story/Lore
+### 8.1.1. Hintergrundinformationen 
+In der Ära des Vergessens, 4610 Jahre nach dem zweiten Chaoskrieg, beginnen die Zwerge von Gamm Moggulir, das Ödland im Norden von Neu Mora wieder zu erschließen. Doch kommen sie nicht sehr weit, da das Ödland unfruchtbar ist und kaum direkt sichtbare Ressourcen bereithält. Bisher waren diese unbewohnten Lande hauptsächlich als Testfläche für zwergische Experimente und Erfindungen genutzt, doch seit einigen Jahren finden Expeditionen Überreste einer untergegangenen und vergessenen Zivilisation. 
         
