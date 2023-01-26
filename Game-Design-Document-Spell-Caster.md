@@ -61,4 +61,4 @@
 
 # 6. Vision 
 ## 6.1. Spielidee 
- 
+Spell Caster ist ein Point-and-Click-Adventure mit Fantasy-Setting und soll Nutzern spielerisch die deutsche Sprache näherbringen. Der Spieler schlüpft in die Rolle eines jungen Zwergs, der gemeinsamen mit einer Fee im Ödland Abenteuer bestreitet. In den einzelnen Leveln müssen mithilfe von Magie Rätsel gelöst werden, mit Objekten interagiert und Items eingesetzt beziehungsweise miteinander kombiniert werden. Dabei kreuzen verschiedene, meist friedliche Kreaturen den Weg des Spielers. Innerhalb der Level erlernt der Nutzende verschiedene deutsche Wörter, die in Quiz-Elementen abgefragt werden.         
