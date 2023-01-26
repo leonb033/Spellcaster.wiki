@@ -61,7 +61,11 @@
 
 # 6. Vision 
 ## 6.1. Spielidee 
-Spell Caster ist ein Point-and-Click-Adventure mit Fantasy-Setting und soll Nutzern spielerisch die deutsche Sprache näherbringen. Der Spieler schlüpft in die Rolle eines jungen Zwergs, der gemeinsamen mit einer Fee im Ödland Abenteuer bestreitet. In den einzelnen Leveln müssen mithilfe von Magie Rätsel gelöst werden, mit Objekten interagiert und Items eingesetzt beziehungsweise miteinander kombiniert werden. Dabei kreuzen verschiedene, meist friedliche Kreaturen den Weg des Spielers. Innerhalb der Level erlernt der Nutzende verschiedene deutsche Wörter, die in Quiz-Elementen abgefragt werden. 
+Spell Caster ist ein Point-and-Click-Adventure mit Fantasy-Setting und soll Nutzern spielerisch die deutsche Sprache näherbringen. Der Spieler schlüpft in die Rolle eines jungen Zwergs, der gemeinsamen mit einer Fee im Ödland Abenteuer bestreitet. In den einzelnen Leveln müssen mithilfe von Magie Rätsel gelöst werden, mit Objekten interagiert und Items eingesetzt beziehungsweise miteinander kombiniert werden. Dabei kreuzen verschiedene, meist friedliche Kreaturen den Weg des Spielers. Innerhalb der Level erlernt der Nutzende verschiedene deutsche Wörter, die in Quiz-Elementen nach deren Abschluss abgefragt werden. 
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214814808-31c33f28-aa43-4495-a1ac-0c741e3f964d.png)
+
+## 6.2. USP
+Ein Point-and-Click-Adventure an sich ist nicht wirklich etwas Besonderes. Auch nicht in der Kombination mit Fantasy-Elementen. Die Einzigartigkeit von Spell Caster ist es, Lerninhalte mithilfe der für das Point-and-Click-Genre üblichen Mechaniken spielerisch zu vermitteln. Die meisten digitalen Anwendungen zum Erlernen einer Fremdsprache beziehungsweise der Erweiterung des Wortschatzes sind reine Lernspiele oder ein einfacher Vokabel-Trainer. Wir wollen hingegen dem Nutzer ein Game mit einer spannenden Story und Mechaniken bieten und gleichzeitig Edutainment-Aspekte einzustreuen. Bei Spell Caster soll es Spaß machen, die deutschen Wörter zu erlernen.      
+
         
