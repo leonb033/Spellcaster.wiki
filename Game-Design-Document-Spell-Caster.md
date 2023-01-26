@@ -122,6 +122,10 @@ Map - Aktuelle Version:
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214886302-ff1e4803-7fb5-4bb5-ab42-f44537b36027.png)
 
+### 8.1.4. Zwergen-Alphabet 
+
+![grafik](https://user-images.githubusercontent.com/79582412/214905663-46742562-269b-4c5f-8e8b-8b28649414df.png)
+ 
 ## 8.2. Gerne 
 * Point-and-Click-Adventure
 * Eines der ältesten Genres von Computerspielen. Entstanden Anfang der 1980er Jahre. Hervorgegangen aus den klassischen Text-Adventures.
@@ -161,4 +165,12 @@ ein Wort erstmalig im Spiel vorkam, kann im ingame Wörterbuch eine Begriffserkl
 
 Um die einzelnen Level erfolgreich abzuschließen, muss der Spieler verschiedene Rätsel lösen. Dabei müssen beispielsweise Items im Inventar miteinander kombiniert werden. Es können jedoch auch Items mit „Zaubersprüchen“ manipuliert werden. Dazu muss der Spieler die richtigen Fremdwörter kennen, sodass der gewünschte Effekt erzielt wird. So wird zusätzlich zum Erlernen der deutschen Sprache auch das logische Denken geschult. Außerdem wird beim Leveldesign darauf geachtet, dass jedes Rätsel über mehrere Lösungswege verfügt. So erhält die Lösung eines Rätsels besondere Bedeutung für den Spieler, da nicht die einzig mögliche Lösung gefunden wurde, sondern die Kreativität des Spielers zum Erfolg geführt hat.
 
+#11. Art
+## 11.1. Farbpalette
+* Die Farben innerhalb des Ödlands sind größtenteils gedeckt, eintönig und in braun bis grau gehalten.
 
+## 11.2. Style
+Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, wie Hilda oder Rick & Morty.
+
+## 11.3. Moodboard
+   
