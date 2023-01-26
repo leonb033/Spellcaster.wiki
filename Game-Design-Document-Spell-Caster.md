@@ -39,3 +39,5 @@
 ![grafik](https://user-images.githubusercontent.com/79582412/214809137-a3a86f1d-5730-4b36-9460-e9c76babe2c3.png)
 
 * **Jira** – Organisationstool
+* * Zugang zum Board: https://spellcaster.atlassian.net/jira/software/projects/SC/boards/1
+ 
