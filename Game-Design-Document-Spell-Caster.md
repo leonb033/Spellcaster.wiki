@@ -78,5 +78,9 @@ Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Au
 * Items können innerhalb des Inventars bewegt und miteinander kombiniert werden. Dazu müssen die entsprechenden Items per Drag-and-Drop-Prinzip übereinander gelegt werden. Jedes Item besitzt eine Beschreibung. 
 * Items aus dem Inventar können in der Spielwelt mit passenden Objekten interagieren und diese manipulieren.
 * Der Begleiter des Spielers, die Fee, kann bei Bedarf Tipps zur Lösung der Rätsel geben. Hierzu muss nur ein Button der UI gedrückt werden und eine Textbox erscheint. Dies kommt vor allem Nutzern mit kognitiven Einschränkungen zugute.
-* Über die UI kann auf das sogenannte Zauberbuch zugegriffen werden. In diesem werden sämtliche Vokabeln des Levels mit Übersetzungen eingetragen. Dieses Glossar füllt sich im Spielverlauf immer weiter. Außerdem werden alle Zaubersprüche sowie aktuelle Missionsziele hier vermerkt.       
+* Über die UI kann auf das sogenannte Zauberbuch zugegriffen werden. In diesem werden sämtliche Vokabeln des Levels mit Übersetzungen eingetragen. Dieses Glossar füllt sich im Spielverlauf immer weiter. Außerdem werden alle Zaubersprüche sowie aktuelle Missionsziele hier vermerkt.
+* Der Spieler kann in der Welt auf NPCs treffen und mit diesen interagieren. In den Gesprächen können Informationen zum Lösen von Rätseln gewonnen werden.
+* Des Weiteren gibt es ein rundenbasiertes Kampf-System. Der Spieler muss abwechselnd Angriffe und Verteidigungs-Moves ausführen. Scheitert, die Abwehr wird eines von drei Leben abgezogen und der aktuelle Abschnitt muss wiederholt werden. Auch der Gegreift greift abwechselnd an und verteidigt. Auch er hat drei Leben, bis er als besiegt gilt.              
+
+
         
