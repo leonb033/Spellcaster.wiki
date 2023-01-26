@@ -53,4 +53,8 @@
 ![grafik](https://user-images.githubusercontent.com/79582412/214810435-48b6e8d7-4d6c-4135-8e68-943bbb60513b.png)
 
 * **Spine** – Animation der 2D-Grafiken
+* **Discord** - Kommunikation innerhalb des Teams
 
+# 4. Wichtige Links und Dokumente 
+* Meeting-Dokumentation: https://srhk-my.sharepoint.com/:w:/g/personal/11015216_stud_hochschule-heidelberg_de/EfepTIUwWAVCug-5pGbu8jQBcERwkpap0veH7-H6HK2jiA?e=7Dk72W
+ 
