@@ -43,4 +43,14 @@
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214809513-31574375-20e6-4bb4-8323-d257d7d70ad7.png)
 
- 
+* **GitHub** – Softwareorganisationstool
+* * Zugang zum Repository: https://github.com/leonb033/Spellcaster
+
+![grafik](https://user-images.githubusercontent.com/79582412/214810042-ef5ca6bf-e434-469c-b0f8-881be20d511c.png)
+
+* **Photoshop** – Erstellung von Texturen und Grafiken 
+
+![grafik](https://user-images.githubusercontent.com/79582412/214810435-48b6e8d7-4d6c-4135-8e68-943bbb60513b.png)
+
+* **Spine** – Animation der 2D-Grafiken
+
