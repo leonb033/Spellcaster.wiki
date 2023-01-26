@@ -112,6 +112,9 @@ Map – Version 1:
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214885958-9aa3feda-08ce-45c4-aa74-96718943e154.png)
 
+Map - Aktuelle Version:
+
+![grafik](https://user-images.githubusercontent.com/79582412/214886302-ff1e4803-7fb5-4bb5-ab42-f44537b36027.png)
 
 
         
