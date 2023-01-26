@@ -79,8 +79,14 @@ Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Au
 * Items aus dem Inventar können in der Spielwelt mit passenden Objekten interagieren und diese manipulieren.
 * Der Begleiter des Spielers, die Fee, kann bei Bedarf Tipps zur Lösung der Rätsel geben. Hierzu muss nur ein Button der UI gedrückt werden und eine Textbox erscheint. Dies kommt vor allem Nutzern mit kognitiven Einschränkungen zugute.
 * Über die UI kann auf das sogenannte Zauberbuch zugegriffen werden. In diesem werden sämtliche Vokabeln des Levels mit Übersetzungen eingetragen. Dieses Glossar füllt sich im Spielverlauf immer weiter. Außerdem werden alle Zaubersprüche sowie aktuelle Missionsziele hier vermerkt.
+* Bei manchen Objekten und Items ist es möglich, Magie anzuwenden. Dem Spieler stehen hierfür verschiedene Optionen, wie vergrößern oder entzünden zur Verfügung.   
 * Der Spieler kann in der Welt auf NPCs treffen und mit diesen interagieren. In den Gesprächen können Informationen zum Lösen von Rätseln gewonnen werden.
-* Des Weiteren gibt es ein rundenbasiertes Kampf-System. Der Spieler muss abwechselnd Angriffe und Verteidigungs-Moves ausführen. Scheitert, die Abwehr wird eines von drei Leben abgezogen und der aktuelle Abschnitt muss wiederholt werden. Auch der Gegreift greift abwechselnd an und verteidigt. Auch er hat drei Leben, bis er als besiegt gilt.              
+* Des Weiteren gibt es ein rundenbasiertes Kampf-System. Der Spieler muss abwechselnd Angriffe und Verteidigungs-Moves ausführen. Scheitert, die Abwehr wird eines von drei Leben abgezogen und der aktuelle Abschnitt muss wiederholt werden. Auch der Gegner greift abwechselnd an und verteidigt. Auch er hat drei Leben, bis er als besiegt gilt.              
 
-
+## 7.3. Vokabel-Training
+* Jedes einzelne Level stellt eine eigene Lektion an verschiedenen Wörtern dar. Interagiert der Spieler das erste Mal mit einem unbekannten Objekt, öffnet sich ein Quiz-Interface. Hierbei hat der Nutzer die Auswahl aus vier verschiedenen Wörtern. Wird die korrekte deutsche Übersetzung ausgewählt, kann mit dem Objekt interagiert werden.
+* Zusätzlich können neue Wörter auch in Gesprächen mit NPCs erlernt werden oder sind Teil der Spielwelt.   
+* Auch die verschiedenen Zaubersprüche sind in Deutsch gehalten und stellen Verben dar, die erlernt werden können. 
+* Nach Abschluss eines Levels startet automatisch eine Art von Vokabel-Trainer. In einem Test muss den englischen Wörtern, die im Level erlernt wurden, die korrekte deutsche Übersetzung zugeordnet werden oder andersherum. Erst wen ein „gutes Ergebnis“ (Fehlerquote von unter 20 %) erzielt wurde und die neuen Wörter sattelfest sind, kann in der Story fortgefahren werden. 
+* Auf diesen Trainer kann auch vom Hauptmenü aus zugegriffen werden und so alte Lektionen wiederholt werden.      
         
