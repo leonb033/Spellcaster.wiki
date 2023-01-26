@@ -40,4 +40,7 @@
 
 * **Jira** – Organisationstool
 * * Zugang zum Board: https://spellcaster.atlassian.net/jira/software/projects/SC/boards/1
+
+![grafik](https://user-images.githubusercontent.com/79582412/214809513-31574375-20e6-4bb4-8323-d257d7d70ad7.png)
+
  
