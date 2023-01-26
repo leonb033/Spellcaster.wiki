@@ -122,5 +122,12 @@ Map - Aktuelle Version:
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214886302-ff1e4803-7fb5-4bb5-ab42-f44537b36027.png)
 
-
+## 8.2. Gerne 
+* Point-and-Click-Adventure
+* Eines der ältesten Genres von Computerspielen. Entstanden Anfang der 1980er Jahre. Hervorgegangen aus den klassischen Text-Adventures.
+* Älteste Point-and-Click-Adventure ist Enchanted Scepters der kalifornischen Firma Silicon Beach Software aus dem Jahre 1984.
+* Zu den bekanntesten Titeln des Genres zählen beispielsweise The Secret of Monkey Island, Dora the Explora oder Deponia.
+* Charakteristisch sind ein einfaches Steuerungs-Schema, 2D-Grafiken, ein Inventarsystem und diverse teilweise knifflige Rätsel-Mechaniken.
+* Auf Plattformen wie Steam verbuchen namhafte Games aus dem Genre immer noch hohe Spielerzahlen. Jährlich werden unzählige Point-and-Click-Adventures veröffentlicht.   
+ 
         
