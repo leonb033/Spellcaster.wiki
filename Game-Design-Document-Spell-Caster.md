@@ -96,5 +96,6 @@ Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Au
 In der Ära des Vergessens, 4610 Jahre nach dem zweiten Chaoskrieg, beginnen die Zwerge von Gamm Moggulir, das Ödland im Norden von Neu Mora wieder zu erschließen. Doch kommen sie nicht sehr weit, da das Ödland unfruchtbar ist und kaum direkt sichtbare Ressourcen bereithält. Bisher waren diese unbewohnten Lande hauptsächlich als Testfläche für zwergische Experimente und Erfindungen genutzt, doch seit einigen Jahren finden Expeditionen Überreste einer untergegangenen und vergessenen Zivilisation. 
 
 ### 8.1.2. Spielverlauf
-
+Der Spieler steuert ein zwergisches Kind, welches bei einer solchen Expedition dabei ist, um Interessantes über die untergegangene Zivilisation herauszufinden. Doch von kindlicher Neugierde getrieben, trennt sich der Spieler-Charakter von seiner Truppe und beginnt sein eigenes Abenteuer, um die Geschichte des Ödlandes zu erkunden. 
+Der Spieler erkundet so einige Felsen, bei denen er einige Überreste von etwas, das wie eine alte Straße aussieht, findet. Außerdem findet er dort auch ein Feenwesen, welches wohl auch diese Straße erforscht. Gemeinsam folgen das Feenwesen und der Spieler der Straße und stoßen so auf Ruinen und Fresken, auf denen eine alte Sprache im Zusammenhang mit Bildern stehen. Das Feenwesen bemerkt, dass es vereinzelt Wörter, aus ihm selbst unbekannten Gründen, verstehen kann und bringt sie dem Spieler-Charakter bei, wodurch dieser magisches Potenzial entfaltet und durch diese altertümliche Sprache die Realität verändern kann.
         
