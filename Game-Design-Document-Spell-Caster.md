@@ -103,4 +103,9 @@ Der Spieler erkundet so einige Felsen, bei denen er einige Überreste von etwas,
 Auf ihrer Erkundung entdecken die beiden später, dass das Ödland einst das erste Königreich überhaupt war und Suneval hieß. Sie treffen auch auf ein unbekanntes altes Volk, welches wohl, seit Sunevals Fall in den Schluchten tief im Ödland überdauerte. Diese Wesen, Langale genannt, waren ein Volk, aus dem sich die Feen tatsächlich entwickelten, als einige von ihnen Reisen durch das Ödland wagten, als dieses noch vom Chaos geradezu verseucht war.
 
 Bei den Langalen bemerken der Spieler und das Feenwesen jedoch eine wichtige Sache: die Verseuchung des magischen Konzeptes des Chaos ist verschwunden. Irgendetwas anderes scheint das Ödland aber noch immer daran zu hindern, wieder zu erblühen. Entsprechend gehen der Spieler und das Feenwesen den Grund suchen, wodurch sie letzendes einen Magier finden, der fast die gesamte Lebens-Energie Sunevals in seinem Eigenheim bündelt, um sich unsterblich zu machen. Diesen gilt es schließlich zu besiegen, um das Ödland wieder lebendig zu machen.
+
+### 8.1.3. Spielwelt
+
+![grafik](https://user-images.githubusercontent.com/79582412/214885675-d4179079-5591-463c-8690-b0f9ef3a94cf.png)
+
         
