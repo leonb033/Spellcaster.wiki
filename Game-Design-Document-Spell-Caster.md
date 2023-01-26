@@ -94,4 +94,7 @@ Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Au
 ## 8.1. Story/Lore
 ### 8.1.1. Hintergrundinformationen 
 In der Ära des Vergessens, 4610 Jahre nach dem zweiten Chaoskrieg, beginnen die Zwerge von Gamm Moggulir, das Ödland im Norden von Neu Mora wieder zu erschließen. Doch kommen sie nicht sehr weit, da das Ödland unfruchtbar ist und kaum direkt sichtbare Ressourcen bereithält. Bisher waren diese unbewohnten Lande hauptsächlich als Testfläche für zwergische Experimente und Erfindungen genutzt, doch seit einigen Jahren finden Expeditionen Überreste einer untergegangenen und vergessenen Zivilisation. 
+
+### 8.1.2. Spielverlauf
+
         
