@@ -181,4 +181,8 @@ Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, w
 ## 11.3. Moodboards
 ![grafik](https://user-images.githubusercontent.com/79582412/214909197-069153b0-7931-4c04-957b-27220512d89d.png)
 
+![grafik](https://user-images.githubusercontent.com/79582412/214909367-7ce27559-aca1-4ee4-a16a-2f5be56475a6.png)
+
+![grafik](https://user-images.githubusercontent.com/79582412/214909407-ad5168d3-3275-4d1f-abab-f83a051db65f.png)
+
    
