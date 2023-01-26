@@ -190,4 +190,16 @@ Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, w
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214910125-708ad89c-f8ae-49bc-b8ba-7e1444382e04.png)
 
-   
+## 11.5. Technische Vorgaben
+* Die Auflösung liegt bei 3.840 x 2.160 Pixeln bei einem Seitenverhältnis von 16:9.
+* Für Animation müssen die Key-Frames einzeln erstellt werden.
+* Der Hintergrund besteht aus mehreren Ebenen. Elemente wie Bäume oder Wolken sollen ebenfalls animiert sein.
+* Der Vordergrund auf dem sich der Spieler später bewegen wird ist ebenfalls eine separate Ebene.
+* Interactables und Items sind ebenfalls eigenständige Grafiken beziehungsweise Sprites.
+* Jede Grafik hat das Format .png und einen transparenten Hintergrund.
+* Alle Vokabeln besitzen ihr eigenes Icon.
+
+# 12. UI
+# 13. Assets
+# 14. Code 
+# 15. Level-Design 
