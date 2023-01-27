@@ -233,7 +233,15 @@ Foreground Level-Key
 
 Background 1 Level-Key 
 
-![grafik](https://user-images.githubusercontent.com/79582412/215074245-a6498519-ae02-48b4-a172-e05481858245.png)
+![grafik](https://user-images.githubusercontent.com/79582412/215074389-99fc7208-0100-437e-a9b6-ec3da8e4a603.png)
+
+Background 2 Level-Key
+
+![grafik](https://user-images.githubusercontent.com/79582412/215074471-e82f4ce8-b02e-48b6-aef4-2832b4e12bdd.png)
+
+Background 3 Level-Key
+
+
 
 
 ## 13.2. Sound
