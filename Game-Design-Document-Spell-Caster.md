@@ -211,7 +211,7 @@ Die vollständige Asset-Liste ist unter folgendem Link zu finden: https://docs.g
 Liste wird von den Bereichen Game Design/Art/Code aktuell gehalten und gepflegt. Hier werden benötigte Assets, Verantwortliche und Deadlines eingetragen.
 
 ## 13.1. 2D-Art
-### 13.1.1. Character
+### 13.1.1. Player-Character
 ![grafik](https://user-images.githubusercontent.com/79582412/215072901-2066a52c-cfc1-4784-ad56-388b88a034b1.png)
 
 Idle-Pose Female
@@ -219,6 +219,15 @@ Idle-Pose Female
 ![grafik](https://user-images.githubusercontent.com/79582412/215073183-1fd402e8-2501-444f-8d96-2f325c383c1c.png)
 
 Idle-Pose Male
+
+### 13.1.2. Assets Level-Key
+![grafik](https://user-images.githubusercontent.com/79582412/215073739-589371ad-b891-4a18-ba2d-a587495696b4.png)
+
+Key-Item
+
+![grafik](https://user-images.githubusercontent.com/79582412/215073811-dbf28041-afd1-45fa-89a1-5b950f571114.png)
+
+Foreground Level-Key
 ## 13.2. Sound
 ## 13.3. Animation
 
