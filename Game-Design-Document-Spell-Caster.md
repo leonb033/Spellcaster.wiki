@@ -280,3 +280,20 @@ Background 5 Level-Key
 # 15. Level-Design 
 ## 15.1. Level-Key
 * Spieler gelangt aus dem Wald auf einem Pfad, der zu einem steinernen Turm führt, der Energie absorbieren zu scheint. Im Hintergrund ist der Waldrand zu erkennen, der Sternenhimmel sowie große Steintafeln.
+* Im Vordergrund befindet sich ein großer Baum auf dessen Ast ein Schlüssel liegt. Dahinter befindet sein ein Friedhof mit einigen Grabsteinen. Eines der Gräber scheint erst kürzlich angelegt worden zu sein. Die Erde ist noch deutlich sichtbar, das hölzerne Kreuz sieht improvisiert aus und die Schaufel wurde vergessen.
+* Um das Tor des Turmes zu öffnen, muss der Spieler den Schlüssel aus dem Baum ergattern. Hierfür muss mit dem Holzkreuz interagieren werden und ein Holzstab daraus gewonnen werden. Jedoch ist dieser deutlich zu klein und muss mit Magie vergrößert werden.
+* Auf der großen Steintafel im Wald sowie auf dem großen Stein neben der Türe zum Turm befinden sich blau-leuchtende Runen. Hier kann der Spieler die Zaubersprüche für vergrößern sowie verkleinern erlernen.
+* Des Weiteren kann aus dem frischen Grab Sand aufgesammelt werden. Das Item wird im nächsten Level benötigt werden. 
+* Hat der Spieler den Schlüssel muss dieser nur noch vergrößert werden und damit das Tor aufgeschlossen werden.
+
+## 15.2. Level-Star
+* Spieler betritt das Observatorium. Dies ist ein massiver, steinerner Turm mit einem Kuppeldach und einem großen runden, zentral in die Mauer eingelassenem Fenster. Hölzerner Fußboden. 
+* Innerhalb des Raumes befindet sich ein großes Bücherregal, Blätter und Zettel sind auf dem Boden verteilt, ein Fernrohr steht zentral im Raum, massiver Schreibtisch mit diversen Alchemie-Utensilien, darunter eine Art Bunsenbrenner mit einem runden Kolben darüber. 
+* Des Weiteren hängt von der Decke ein Modell eines unbekannten Sonnensystems. In einer Ecke steht auf einem kleinen Tisch ein Globus.
+* Auf der rechten Seite ist eine schwere Eisentüre zu erkennen, die mit drei blau leuchtenden Sigeln verschlossen ist, die nach und nach vom Spieler gelöst werden müssen. Hierfür muss der Spieler drei verschiedene Sternkarten finden, die jeweils einen Buchstaben darstellen.
+* Die erste Karte befindet sich auf einen der Zettel auf dem Boden. Dieser kann in das Inventar genommen und dort inspiziert werden. Enthält den Buchstaben „T“. 
+* Das zweite Sternenbild sieht der Spieler durch einen Blick durch das Fernrohr. Jedoch muss hierfür die Linse gefunden werden. Diese wird mithilfe des Items „Sand“ aus „Level – Key“ hergestellt werden. Dazu muss der Spieler den Sand mit den Alchemie-Utensilien zu Glas schmelzen. Enthält den Buchstaben „O“.  
+* Die letzten Sternenkarte findet sich im Inneren des Globus. Dieser kann nur mit einem passenden Schlüssel geöffnet werden. Findet sich in einer der Schubladen des Schreibtisches.
+* Spieler gibt an der versiegelten Tür das Passwort TOD an. Diese öffnet sich schwerfällig und dahinter befindet sich eine steinige Treppe, die in die Tiefe führt.
+
+## 15.3. Level-Crypta     
