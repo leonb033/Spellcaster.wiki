@@ -278,3 +278,5 @@ Background 5 Level-Key
 ![grafik](https://user-images.githubusercontent.com/79582412/215076422-7c0e1808-4b21-40f9-b3cd-60581e03c1b5.png)
  
 # 15. Level-Design 
+## 15.1. Level-Key
+* Spieler gelangt aus dem Wald auf einem Pfad, der zu einem steinernen Turm führt, der Energie absorbieren zu scheint. Im Hintergrund ist der Waldrand zu erkennen, der Sternenhimmel sowie große Steintafeln.
