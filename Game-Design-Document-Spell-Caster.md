@@ -228,6 +228,14 @@ Key-Item
 ![grafik](https://user-images.githubusercontent.com/79582412/215073811-dbf28041-afd1-45fa-89a1-5b950f571114.png)
 
 Foreground Level-Key
+
+![grafik](https://user-images.githubusercontent.com/79582412/215074172-aeef0dc9-a4b0-4a0c-8553-501daddd03ce.png)
+
+Background 1 Level-Key 
+
+![grafik](https://user-images.githubusercontent.com/79582412/215074245-a6498519-ae02-48b4-a172-e05481858245.png)
+
+
 ## 13.2. Sound
 ## 13.3. Animation
 
