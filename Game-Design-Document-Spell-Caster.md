@@ -270,7 +270,11 @@ Background 4 Level-Key
 Background 5 Level-Key
 
 ## 13.2. Sound
+### 13.2.1. Sprachausgabe
+**Wörter Level-Key:**
+
 ## 13.3. Animation
+## 13.4. Vokabeln 
 
 # 14. Code
 [Programmier bitte noch eintragen!]
