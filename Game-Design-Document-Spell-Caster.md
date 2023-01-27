@@ -296,4 +296,14 @@ Background 5 Level-Key
 * Die letzten Sternenkarte findet sich im Inneren des Globus. Dieser kann nur mit einem passenden Schlüssel geöffnet werden. Findet sich in einer der Schubladen des Schreibtisches.
 * Spieler gibt an der versiegelten Tür das Passwort TOD an. Diese öffnet sich schwerfällig und dahinter befindet sich eine steinige Treppe, die in die Tiefe führt.
 
-## 15.3. Level-Crypta     
+## 15.3. Level-Crypta  
+* Der Spieler gelangt über die lange steinerne Treppe in ein großes Kellergewölbe unter dem Observatorium. Dabei handelt es sich um eine Art von Krypta, darauf deuten etliche steinerne sowie hölzerne Särge und verteilte Gebeine hin. Jedoch ist dieser Ort nicht so leblos wie man erwarten sollte. Denn die Natur ist in die alten Gemäuer eingedrungen.
+* Schlingpflanzen und Ranken bedecken die kalten Wände und kleine Bäume, Büsche sowie Blumen sprießen aus den Fugen und vereinzelt aus den Särge. Im Hintergrund des Levels kann der Spieler kleine Tiere wie Mäuse oder Hasen erkennen.
+* Der Vordergrund besteht aus einem grob gemauerten Boden und einer Reihe von Säulen an den sich 4 Haltevorrichtungen für Fackeln befinden. Alle sind gefüllt nur die erste fehlt.  
+* Diese Fackel muss der Spieler sich selbst craften. Dazu verwendet er ein auf dem Boden liegenden Bein-Knochen sowie ein altes Tuch, dass eines der Skelette trägt. Beide Items müssen im Inventar miteinander kombiniert werden.
+* Auf einem zentral in der Krypta platzierten besonders großen Sarkophag befinden sich blau leuchtende Runen. Hier kann der Spieler den Zauberspruch „entzünden“ erlernen.
+* Nun kann die improvisierte Fackel mithilfe von Magie angezündet werden. Jetzt müssen nur die restlichen Fackeln ebenfalls entzündet werden.
+* Anschließend öffnet sich laut und ruckelnd eine eingelassene Türe in der Wand und gebt den Weg in eine weitere Kammer frei – das eigentliche Versteck des Magiers.
+* Die Kammer ist eher eine Höhle unterhalb des Turm-Fundamentes. Im Hintergrund wächst ein mächtiger Baum in die Höhe. Durch Löcher in der Decke fällt fahles Mondlicht auf den Boden.
+* In der Mitte des Raumes befindet sich ein leicht erhöhtes rundes steinernes Plateau. An dessen Rand sind in einem Kreis verteilt unbekannte rot leuchtende Runen. Zentral steht der Magier und absorbiert Energieströme. Der Spieler muss ihn ansprechen und der finale Kampf startet.
+* Story und Spiel endet danach.            
