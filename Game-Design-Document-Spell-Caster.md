@@ -213,8 +213,12 @@ Liste wird von den Bereichen Game Design/Art/Code aktuell gehalten und gepflegt.
 ## 13.1. 2D-Art
 ### 13.1.1. Character
 ![grafik](https://user-images.githubusercontent.com/79582412/215072901-2066a52c-cfc1-4784-ad56-388b88a034b1.png)
-Idle-Animation Female
 
+Idle-Pose Female
+
+![grafik](https://user-images.githubusercontent.com/79582412/215073183-1fd402e8-2501-444f-8d96-2f325c383c1c.png)
+
+Idle-Pose Male
 ## 13.2. Sound
 ## 13.3. Animation
 
