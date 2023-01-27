@@ -221,6 +221,26 @@ Idle-Pose Female
 Idle-Pose Male
 
 ### 13.1.2. Assets Level-Key
+![grafik](https://user-images.githubusercontent.com/79582412/215074964-02dca6de-4fa7-4864-bf22-58bb1aee3438.png)
+
+Interactable Shovel
+
+![grafik](https://user-images.githubusercontent.com/79582412/215075163-939dad18-a386-483c-b698-f2f801615bc3.png)
+
+Interactable Soil
+
+![grafik](https://user-images.githubusercontent.com/79582412/215075320-a995d8dc-eccc-42ce-9fab-daa3594318e7.png)
+
+Interactable Stone
+
+![grafik](https://user-images.githubusercontent.com/79582412/215075377-0142ace8-c6c1-44fc-88a9-dd766c04939d.png)
+
+Interactable Door open
+
+![grafik](https://user-images.githubusercontent.com/79582412/215075476-821cc8ec-d489-4866-a915-2b02fb10ef98.png)
+
+
+
 ![grafik](https://user-images.githubusercontent.com/79582412/215073739-589371ad-b891-4a18-ba2d-a587495696b4.png)
 
 Key-Item
@@ -241,8 +261,13 @@ Background 2 Level-Key
 
 Background 3 Level-Key
 
+![grafik](https://user-images.githubusercontent.com/79582412/215074664-5dfa534b-e7dc-4437-adba-5bb368ef6692.png)
 
+Background 4 Level-Key
 
+![grafik](https://user-images.githubusercontent.com/79582412/215074768-72284ff2-312c-46d4-9153-1cc5a6f52de8.png)
+
+Background 5 Level-Key
 
 ## 13.2. Sound
 ## 13.3. Animation
