@@ -233,13 +233,13 @@ Interactable Soil
 
 Interactable Stone
 
-![grafik](https://user-images.githubusercontent.com/79582412/215075377-0142ace8-c6c1-44fc-88a9-dd766c04939d.png)
+![grafik](https://user-images.githubusercontent.com/79582412/215075476-821cc8ec-d489-4866-a915-2b02fb10ef98.png)
 
 Interactable Door open
 
-![grafik](https://user-images.githubusercontent.com/79582412/215075476-821cc8ec-d489-4866-a915-2b02fb10ef98.png)
+![grafik](https://user-images.githubusercontent.com/79582412/215075782-26310d1a-06c3-4894-85d0-fadc897f3650.png)
 
-
+Interactable Door closed
 
 ![grafik](https://user-images.githubusercontent.com/79582412/215073739-589371ad-b891-4a18-ba2d-a587495696b4.png)
 
