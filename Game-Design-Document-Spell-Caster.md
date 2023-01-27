@@ -208,6 +208,15 @@ Das ausgearbeitete UI-Konzept ist unter folgendem Link zu finden: https://jamboa
 # 13. Assets
 Die vollständige Asset-Liste ist unter folgendem Link zu finden: https://docs.google.com/spreadsheets/d/1q4rBCkYniMvC7l8lqF0fE-KWo3XZAanHTmsTWL78fOM/edit#gid=0
 
+Liste wird von den Bereichen Game Design/Art/Code aktuell gehalten und gepflegt. Hier werden benötigte Assets, Verantwortliche und Deadlines eingetragen.
+
+## 13.1. 2D-Art
+### 13.1.1. Character
+![grafik](https://user-images.githubusercontent.com/79582412/215072901-2066a52c-cfc1-4784-ad56-388b88a034b1.png)
+
+
+## 13.2. Sound
+## 13.3. Animation
 
 # 14. Code 
 # 15. Level-Design 
