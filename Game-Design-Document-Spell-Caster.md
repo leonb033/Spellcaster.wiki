@@ -126,7 +126,7 @@ Map - Aktuelle Version:
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214905663-46742562-269b-4c5f-8e8b-8b28649414df.png)
  
-## 8.2. Gerne 
+## 8.2. Genre 
 * Point-and-Click-Adventure
 * Eines der ältesten Genres von Computerspielen. Entstanden Anfang der 1980er Jahre. Hervorgegangen aus den klassischen Text-Adventures.
 * Älteste Point-and-Click-Adventure ist Enchanted Scepters der kalifornischen Firma Silicon Beach Software aus dem Jahre 1984.
