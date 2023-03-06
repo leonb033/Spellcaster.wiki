@@ -62,6 +62,7 @@
 # 6. Vision 
 ## 6.1. Spielidee 
 _Verfasst von Tim Rantzau._
+
 Spell Caster ist ein Point-and-Click-Adventure mit Fantasy-Setting und soll Nutzern spielerisch die deutsche Sprache näherbringen. Der Spieler schlüpft in die Rolle eines jungen Zwergs, der gemeinsamen mit einer Fee im Ödland Abenteuer bestreitet. In den einzelnen Leveln müssen mithilfe von Magie Rätsel gelöst werden, mit Objekten interagiert und Items eingesetzt beziehungsweise miteinander kombiniert werden. Dabei kreuzen verschiedene, meist friedliche Kreaturen den Weg des Spielers. Innerhalb der Level erlernt der Nutzende verschiedene deutsche Wörter, die in Quiz-Elementen nach deren Abschluss abgefragt werden. 
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214814808-31c33f28-aa43-4495-a1ac-0c741e3f964d.png)
