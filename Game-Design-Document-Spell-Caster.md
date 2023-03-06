@@ -68,13 +68,19 @@ Spell Caster ist ein Point-and-Click-Adventure mit Fantasy-Setting und soll Nutz
 ![grafik](https://user-images.githubusercontent.com/79582412/214814808-31c33f28-aa43-4495-a1ac-0c741e3f964d.png)
 
 ## 6.2. USP
+_Verfasst von Tim Rantzau._
+
 Ein Point-and-Click-Adventure an sich ist nicht wirklich etwas Besonderes. Auch nicht in der Kombination mit Fantasy-Elementen. Die Einzigartigkeit von Spell Caster ist es, Lerninhalte mithilfe der für das Point-and-Click-Genre üblichen Mechaniken spielerisch zu vermitteln. Die meisten digitalen Anwendungen zum Erlernen einer Fremdsprache beziehungsweise der Erweiterung des Wortschatzes sind reine Lernspiele oder ein einfacher Vokabel-Trainer. Wir wollen hingegen dem Nutzer ein Game mit einer spannenden Story und Mechaniken bieten und gleichzeitig Edutainment-Aspekte einstreuen. Bei Spell Caster soll es Spaß machen, die deutschen Wörter zu erlernen. 
 
 # 7. Gameplay
 ## 7.1. Steuerung 
+_Verfasst von Tim Rantzau._
+
 Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Auf dem PC kann der Spieler das gesamte Interface sowie das Gameplay mithilfe einer Maus bedienen beziehungsweise bestreiten. Durch dieses einfache Steuerungs-Schema soll das Game schnell bedient werden können, auch beispielsweise von Nutzern, die in ihrer Motorik und Bewegung eingeschränkt sind. Auf dem Smartphone erfolgt die Steuerung mithilfe von Druck- und Wisch-Bewegungen.  
 
-## 7.2. Spielmechaniken      
+## 7.2. Spielmechaniken 
+_Verfasst von Tim Rantzau._
+     
 * Durch Klicken oder Tippen auf den Bildschirm bewegt sich der Charakter an die entsprechende Stelle.
 * Bestimmte, hervorgehobene Objekte in den Leveln können in das Inventar des Spielers aufgenommen. Mit anderen kann ausschließlich interagieren werden.
 * Items können innerhalb des Inventars bewegt und miteinander kombiniert werden. Dazu müssen die entsprechenden Items per Drag-and-Drop-Prinzip übereinander gelegt werden. Jedes Item besitzt eine Beschreibung. 
@@ -86,6 +92,8 @@ Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Au
 * Des Weiteren gibt es ein rundenbasiertes Kampf-System. Der Spieler muss abwechselnd Angriffe und Verteidigungs-Moves ausführen. Scheitert, die Abwehr wird eines von drei Leben abgezogen und der aktuelle Abschnitt muss wiederholt werden. Auch der Gegner greift abwechselnd an und verteidigt. Auch er hat drei Leben, bis er als besiegt gilt.              
 
 ## 7.3. Vokabel-Training
+_Verfasst von Tim Rantzau._
+
 * Jedes einzelne Level stellt eine eigene Lektion an verschiedenen Wörtern dar. Interagiert der Spieler das erste Mal mit einem unbekannten Objekt, öffnet sich ein Quiz-Interface. Hierbei hat der Nutzer die Auswahl aus vier verschiedenen Wörtern. Wird die korrekte deutsche Übersetzung ausgewählt, kann mit dem Objekt interagiert werden.
 * Zusätzlich können neue Wörter auch in Gesprächen mit NPCs erlernt werden oder sind Teil der Spielwelt.   
 * Auch die verschiedenen Zaubersprüche sind in Deutsch gehalten und stellen Verben dar, die erlernt werden können. 
@@ -95,9 +103,13 @@ Spell Caster kann sowohl auf dem PC sowie auf dem Smartphone gespielt werden. Au
 # 8. Thematik 
 ## 8.1. Story/Lore
 ### 8.1.1. Hintergrundinformationen 
+_Verfasst von Robin Günther._
+
 In der Ära des Vergessens, 4610 Jahre nach dem zweiten Chaoskrieg, beginnen die Zwerge von Gamm Moggulir, das Ödland im Norden von Neu Mora wieder zu erschließen. Doch kommen sie nicht sehr weit, da das Ödland unfruchtbar ist und kaum direkt sichtbare Ressourcen bereithält. Bisher waren diese unbewohnten Lande hauptsächlich als Testfläche für zwergische Experimente und Erfindungen genutzt, doch seit einigen Jahren finden Expeditionen Überreste einer untergegangenen und vergessenen Zivilisation. 
 
 ### 8.1.2. Spielverlauf
+_Verfasst von Robin Günther._
+
 Der Spieler steuert ein zwergisches Kind, welches bei einer solchen Expedition dabei ist, um Interessantes über die untergegangene Zivilisation herauszufinden. Doch von kindlicher Neugierde getrieben, trennt sich der Spieler-Charakter von seiner Truppe und beginnt sein eigenes Abenteuer, um die Geschichte des Ödlandes zu erkunden.
  
 Der Spieler erkundet so einige Felsen, bei denen er einige Überreste von etwas, das wie eine alte Straße aussieht, findet. Außerdem findet er dort auch ein Feenwesen, welches wohl auch diese Straße erforscht. Gemeinsam folgen das Feenwesen und der Spieler der Straße und stoßen so auf Ruinen und Fresken, auf denen eine alte Sprache im Zusammenhang mit Bildern stehen. Das Feenwesen bemerkt, dass es vereinzelt Wörter, aus ihm selbst unbekannten Gründen, verstehen kann und bringt sie dem Spieler-Charakter bei, wodurch dieser magisches Potenzial entfaltet und durch diese altertümliche Sprache die Realität verändern kann.
@@ -129,6 +141,8 @@ Map - Aktuelle Version:
 ![grafik](https://user-images.githubusercontent.com/79582412/214905663-46742562-269b-4c5f-8e8b-8b28649414df.png)
  
 ## 8.2. Genre 
+_Verfasst von Tim Rantzau._
+
 * Point-and-Click-Adventure
 * Eines der ältesten Genres von Computerspielen. Entstanden Anfang der 1980er Jahre. Hervorgegangen aus den klassischen Text-Adventures.
 * Älteste Point-and-Click-Adventure ist Enchanted Scepters der kalifornischen Firma Silicon Beach Software aus dem Jahre 1984.
@@ -202,12 +216,16 @@ Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, w
 * Alle Vokabeln besitzen ihr eigenes Icon.
 
 # 12. UI
+_Verfasst und erstellt von Tim Rantzau._
+
 * Sämtliche Schaltfläche sind einzelne Bilddateien und müssen groß genug sein um auch auf dem Smartphone komfortabel genutzt werden zu können.
 * Fenster (Inventar etc.) innerhalb des Spiels sollten minimal gehalten sein, geschlossen werden können sowie so wenig wie möglich vom Bildschirm verdecken.
 
 Das ausgearbeitete UI-Konzept ist unter folgendem Link zu finden: https://jamboard.google.com/d/1STjWkmlEiQu4yusZ1pYeXjLtZJeIQvP0Hhl7KDo7XMY/viewer
     
 # 13. Assets
+_Verfasst und erstellt von Tim Rantzau._
+
 Die vollständige Asset-Liste ist unter folgendem Link zu finden: https://docs.google.com/spreadsheets/d/1q4rBCkYniMvC7l8lqF0fE-KWo3XZAanHTmsTWL78fOM/edit#gid=0
 
 Liste wird von den Bereichen Game Design/Art/Code aktuell gehalten und gepflegt. Hier werden benötigte Assets, Verantwortliche und Deadlines eingetragen.
@@ -285,6 +303,8 @@ Background 5 Level-Key
  
 # 15. Level-Design 
 ## 15.1. Level-Key
+_Verfasst von Tim Rantzau._
+
 * Spieler gelangt aus dem Wald auf einem Pfad, der zu einem steinernen Turm führt, der Energie absorbieren zu scheint. Im Hintergrund ist der Waldrand zu erkennen, der Sternenhimmel sowie große Steintafeln.
 * Im Vordergrund befindet sich ein großer Baum auf dessen Ast ein Schlüssel liegt. Dahinter befindet sein ein Friedhof mit einigen Grabsteinen. Eines der Gräber scheint erst kürzlich angelegt worden zu sein. Die Erde ist noch deutlich sichtbar, das hölzerne Kreuz sieht improvisiert aus und die Schaufel wurde vergessen.
 * Um das Tor des Turmes zu öffnen, muss der Spieler den Schlüssel aus dem Baum ergattern. Hierfür muss mit dem Holzkreuz interagieren werden und ein Holzstab daraus gewonnen werden. Jedoch ist dieser deutlich zu klein und muss mit Magie vergrößert werden.
@@ -293,6 +313,8 @@ Background 5 Level-Key
 * Hat der Spieler den Schlüssel muss dieser nur noch vergrößert werden und damit das Tor aufgeschlossen werden.
 
 ## 15.2. Level-Star
+_Verfasst von Tim Rantzau._
+
 * Spieler betritt das Observatorium. Dies ist ein massiver, steinerner Turm mit einem Kuppeldach und einem großen runden, zentral in die Mauer eingelassenem Fenster. Hölzerner Fußboden. 
 * Innerhalb des Raumes befindet sich ein großes Bücherregal, Blätter und Zettel sind auf dem Boden verteilt, ein Fernrohr steht zentral im Raum, massiver Schreibtisch mit diversen Alchemie-Utensilien, darunter eine Art Bunsenbrenner mit einem runden Kolben darüber. 
 * Des Weiteren hängt von der Decke ein Modell eines unbekannten Sonnensystems. In einer Ecke steht auf einem kleinen Tisch ein Globus.
@@ -303,6 +325,8 @@ Background 5 Level-Key
 * Spieler gibt an der versiegelten Tür das Passwort TOD an. Diese öffnet sich schwerfällig und dahinter befindet sich eine steinige Treppe, die in die Tiefe führt.
 
 ## 15.3. Level-Crypta  
+_Verfasst von Tim Rantzau._
+
 * Der Spieler gelangt über die lange steinerne Treppe in ein großes Kellergewölbe unter dem Observatorium. Dabei handelt es sich um eine Art von Krypta, darauf deuten etliche steinerne sowie hölzerne Särge und verteilte Gebeine hin. Jedoch ist dieser Ort nicht so leblos wie man erwarten sollte. Denn die Natur ist in die alten Gemäuer eingedrungen.
 * Schlingpflanzen und Ranken bedecken die kalten Wände und kleine Bäume, Büsche sowie Blumen sprießen aus den Fugen und vereinzelt aus den Särge. Im Hintergrund des Levels kann der Spieler kleine Tiere wie Mäuse oder Hasen erkennen.
 * Der Vordergrund besteht aus einem grob gemauerten Boden und einer Reihe von Säulen an den sich 4 Haltevorrichtungen für Fackeln befinden. Alle sind gefüllt nur die erste fehlt.  
