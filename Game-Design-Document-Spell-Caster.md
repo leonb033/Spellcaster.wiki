@@ -154,6 +154,8 @@ _Verfasst von Tim Rantzau._
 * Mobile Android und Windows 
 
 # 9. Zielgruppe 
+_Verfasst von Tim Rantzau._
+
 Vorgabe der Hochschule ist es ein Serious Games, XR-Simulationen, Edutainment- oder Mixed-Reality Anwendungen zu entwickeln. Wir haben uns dafür entschieden, ein Vokabel-Lernspiel zu entwerfen, um Kindern im Grundschulalter die deutsche Sprache näher zu bringen. Dabei wichtig zu erwähnen ist, dass
 das Spiel speziell für Kinder entwickelt wird, die eine andere Muttersprache haben als Deutsch. Unser Spiel namens soll den jungen Spielern nicht nur visuell ansprechen, sondern auch leicht zu bedienen sein. Die wichtigste Eigenschaft ist jedoch das Lernen. Das Lernen der deutschen Sprache, sowohl in der Aussprache als auch in der richtigen Schreibweise, ist der Fokus unseres Projekts.
 
@@ -173,6 +175,8 @@ Die ausgewählten Lerninhalte sind speziell für junge Schüler ausgelegt. Die z
 Der Vorteil an Lernen mit Videospielen ist, dass die Grundschüler ein Computer nicht als ein Werkzeug zum Lernen betrachten, sondern als ein Spielzeug. Somit hat man leichten Zugriff zu den Interessen und der Neugier der Zielgruppe.
 
 # 10. Lerninhalte 
+_Verfasst von Tim Rantzau._
+
 Das primäre Lernziel des Spiels ist das Erlernen der deutschen Sprache. Das Spiel soll jedoch den Spielenden auch andere Themen wie logisches Denken, strategisches Handeln, Kreativität sowie Allgemeinwissen den Spielenden vermitteln und diese Fähigkeiten fördern.
 
 Deutsch wird weltweit von circa 185 Millionen Menschen als Mutter- oder Fremdsprache gesprochen und es ist die meistgesprochene Muttersprache in der
