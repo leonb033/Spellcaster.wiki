@@ -2,7 +2,7 @@ _Verfasst von Leon Bißdorf._
 
 # Interactable System
 Das Interactable System `Interactable.cs` ist eine abstrakte Klasse, von der alle Interactables ableiten.
-Interactables sind jene Objekte mit denen der Spielende interagieren kann und somit essentielller Teil des Gameplays.
+Interactables sind jene Objekte mit denen der Spielende interagieren kann und somit essentielller Bestandteil des Gameplays.
 
 Neben allgemeinen Informationen wie Titel, Beschreibung und Sprite definieren Interactables die Methoden `Inspect()`, `Use()`, `PickUp()` und `Enchant()`.
 `PickUp()` gibt den Spieler die Möglichkeit das Objekt in das Inventar aufzunehmen. Diese Funktion ist bei jedem Interactable identisch und wird daher in der Elternklasse definiert. Die anderen 3 Methoden sind als `virtual` definiert und werden von jedem Interactable in der Unterklasse individuell implementiert. Interactables müssen jedoch nicht alle Methoden definieren, weshalb durch 4 Booleans angegeben wird welche Funktionen über das Interaction Menu aufgerufen werden können.
