@@ -186,112 +186,172 @@ ein Wort erstmalig im Spiel vorkam, kann im ingame Wörterbuch eine Begriffserkl
 Um die einzelnen Level erfolgreich abzuschließen, muss der Spieler verschiedene Rätsel lösen. Dabei müssen beispielsweise Items im Inventar miteinander kombiniert werden. Es können jedoch auch Items mit „Zaubersprüchen“ manipuliert werden. Dazu muss der Spieler die richtigen Fremdwörter kennen, sodass der gewünschte Effekt erzielt wird. So wird zusätzlich zum Erlernen der deutschen Sprache auch das logische Denken geschult. Außerdem wird beim Leveldesign darauf geachtet, dass jedes Rätsel über mehrere Lösungswege verfügt. So erhält die Lösung eines Rätsels besondere Bedeutung für den Spieler, da nicht die einzig mögliche Lösung gefunden wurde, sondern die Kreativität des Spielers zum Erfolg geführt hat.
 
 # 11. Art
-## 11.1. Farbpalette
-* Die Farben innerhalb des Ödlands sind größtenteils gedeckt, eintönig und in braun bis grau gehalten.
+## 11.1.Moodboard & Concepts: 
 
-## 11.2. Style
-Der Art-Style von Spell Caster orientiert sich vor allem an modernen Cartoons, wie Hilda oder Rick & Morty.
+![1](https://user-images.githubusercontent.com/120484858/224121738-360ef86a-2591-48ca-a308-c7537a75df76.png)
+![2](https://user-images.githubusercontent.com/120484858/224123281-29ea8a3d-20e0-452b-b887-02113639f324.png)
 
-![grafik](https://user-images.githubusercontent.com/79582412/214908928-3d634305-26a0-4472-97f1-7b88374efd26.png)
+### Character Moodboard:
 
-![grafik](https://user-images.githubusercontent.com/79582412/214908961-8596f15b-b50f-4e56-ac50-7d50b1534deb.png)
+![3](https://user-images.githubusercontent.com/120484858/224123503-a2840dff-69f2-4da9-b858-c2ba7cf9d0b7.png)
 
-![grafik](https://user-images.githubusercontent.com/79582412/214909012-00923735-d5d9-43f8-9639-a1fc8fa68b4b.png)
+### Fee:
 
-## 11.3. Moodboards
-![grafik](https://user-images.githubusercontent.com/79582412/214909197-069153b0-7931-4c04-957b-27220512d89d.png)
+![8](https://user-images.githubusercontent.com/120484858/224123466-a4d0a182-1269-45ef-90dd-848d207833f8.png)
 
-![grafik](https://user-images.githubusercontent.com/79582412/214909367-7ce27559-aca1-4ee4-a16a-2f5be56475a6.png)
 
-![grafik](https://user-images.githubusercontent.com/79582412/214909407-ad5168d3-3275-4d1f-abab-f83a051db65f.png)
+### Scenery:
 
-## 11.4. Concept Art
-![grafik](https://user-images.githubusercontent.com/79582412/214909839-8efd7d3b-0929-460b-bf82-22eb0339069a.png)
+ Hilda:
 
-![grafik](https://user-images.githubusercontent.com/79582412/214910125-708ad89c-f8ae-49bc-b8ba-7e1444382e04.png)
+![7](https://user-images.githubusercontent.com/120484858/224123603-bea78f35-01a8-4e52-aac4-9fd81dadb1a0.png)
 
-## 11.5. Technische Vorgaben
-* Die Auflösung liegt bei 3.840 x 2.160 Pixeln bei einem Seitenverhältnis von 16:9.
-* Für Animation müssen die Key-Frames einzeln erstellt werden.
-* Der Hintergrund besteht aus mehreren Ebenen. Elemente wie Bäume oder Wolken sollen ebenfalls animiert sein.
-* Der Vordergrund auf dem sich der Spieler später bewegen wird ist ebenfalls eine separate Ebene.
-* Interactables und Items sind ebenfalls eigenständige Grafiken beziehungsweise Sprites.
-* Jede Grafik hat das Format .png und einen transparenten Hintergrund.
-* Alle Vokabeln besitzen ihr eigenes Icon.
+Bee & Puppycat:
 
-# 12. UI
-_Verfasst und erstellt von Tim Rantzau._
+![4](https://user-images.githubusercontent.com/120484858/224123797-fb8c4e4d-2b6e-45b1-a450-b363c499e72c.png)
 
-* Sämtliche Schaltfläche sind einzelne Bilddateien und müssen groß genug sein um auch auf dem Smartphone komfortabel genutzt werden zu können.
-* Fenster (Inventar etc.) innerhalb des Spiels sollten minimal gehalten sein, geschlossen werden können sowie so wenig wie möglich vom Bildschirm verdecken.
+
+Rick & Morty:
+
+![6](https://user-images.githubusercontent.com/120484858/224123834-e5d45b21-1094-41a4-9ca3-4535c32b26a0.png)
+
+
+Paranormal Park:
+
+![5](https://user-images.githubusercontent.com/120484858/224123883-986f7cce-267f-4c7c-bc61-ff20fd2ae463.png)
+
+### Concepts:
+
+Map Concept:
+
+![9](https://user-images.githubusercontent.com/120484858/224123998-41a5e5ac-b365-4153-a961-0f26f02d95ac.png)
+
+ Sketch Level 1:
+
+![s1](https://user-images.githubusercontent.com/120484858/224125397-6c59f6ce-3e5a-4e28-b7ae-bf8e8d118d03.png)
+
+ Sketch Level 2:
+
+![s2](https://user-images.githubusercontent.com/120484858/224125416-e914de4b-7b27-4122-9507-f0f3214e8e62.png)
+
+Sketch Level 3:
+
+![s3](https://user-images.githubusercontent.com/120484858/224125488-a56aa555-c7c4-42f1-a645-b97941d8bc00.png)
+
+
+
+## 11.2. Style: Das Design von Spellcaster
+
+### Wichtig:
+
+-Auflösung des Spiels: 1920 x 1080 px 
+-Verwendetes Tool: Krita 
+-Für Animationen müssen die Key-Frames einzeln erstellt werden 
+-Der Hintergrund besteht aus mehreren Ebenen, der Vordergrund, auf dem sich der Spieler bewegt ist, ebenfalls eine separate Ebene 
+-Auch Interactables und Items sind eigenstädnige Grafiken bzw. Sprites 
+-Jede Grafik hat das Format .png und einen transparenten Hintergrund 
+-Umrandungen bzw. Outlines wurden mit dem “b) Basic –1"-Pinsel in der Größe 5 gemacht, bei feineren Linien wie z.B. Gesichtszügen wurde die Größe 2 verwendet. 
+-Der “b) Basic –1"-Pinsel wurde auch zum Colorieren verwendet, bei Objekten werden nur zwei verschiedene Farbtöne verwendet, um einen Glanz- oder Schatteneffekt zu erzielen, außer bei Objekten, die eine metallische Wirkung erzielen sollten, diese verfügen über drei verschiedene Farbtöne. 
+-Spezielle Effekte wie z.B. das Feuer oder der leuchtende Baum wurden zusätzlich durch Verwendung des “b) Airbrush Soft”-Pinsels und des “k) Blender basic”-Pinsels erstellt. 
+
+
+### Character-Design
+
+-Das Character-Design orientiert sich stark an dem Character-Design des Cartoons Hilda 
+-Beim Charakter Hilda werden insgesamt sechs verschiedene Farben benutzt, von denen vier hauptsächlich für das Design der Kleidung verwendet werden. 
+-Die Kleidung selbst weist nur wenige komplexe Muster, Strukturen o.ä. auf, sowie eine sparsame Verwendung von Schattierungen, welche z.B. am Schaal oder bei den Haaren des Charakters zu erkennen sind. 
+
+### Der Charakter Hilda aus der gleichnamigen Cartoon-Serie:
+
+![H1](https://user-images.githubusercontent.com/120484858/224126054-fa7e83ff-7ba2-4cbf-9441-a737b56d8b06.png)
+![H2](https://user-images.githubusercontent.com/120484858/224126066-30845827-1cc1-4e52-bbab-708762c0e3e7.png)
+
+### Der Hauptcharakter aus Spellcaster: 
+
+-Für die Kleidung des Charakters wurden maximal vier verschiedene Farben verwendet. 
+-Die Farbe Gelb wurde gewählt, da diese nicht nur als lebhaft und verspielt gilt, sondern auch besonders intensiv und auffällig ist und die Spielfigur somit leicht erkennbar macht. 
+-Die Farbe Blau wurde gewählt, um einen Kontrast zum Gelb zu geben und um den Spieler ein Gefühl von Harmonie, Vertrauen und Ausgeglichenheit zu geben.  
+-Die Farbe Rot wurde gewählt, um dem Charakter bzw. dem Spieler das Gefühl von Dynamik und Stärke zu verleihen. 
+-Als Haarfarbe wurde die Farbe Braun gewählt, da diese die in Europa am weitesten verbreitete Haarfarbe ist und die zweithäufigste Haarfarbe weltweit, weswegen diese Farbe es der Zielgruppe besser ermöglicht, sich in dem Charakter wiederzuerkennen.  
+-Auch bei dem Design des Charakters wurde auf die minimale Verwendung von Schattierungen geachtet, weswegen diese nur in den Haaren und am Halsbereich des Oberteils vorkommen. 
+
+![Char 1](https://user-images.githubusercontent.com/120484858/224126500-58a5f585-1021-4a02-a55f-67676054a309.png)
+![Char Pal](https://user-images.githubusercontent.com/120484858/224126511-c2f3852d-824b-4569-b106-7387f5390666.png)
+
+### Der Antagonist in Spellcaster: 
+
+-Für die Kleidung des Charakters wurden maximal drei verschiedene Farben verwendet. 
+-Die Farbe Schwarz wurde gewählt, da diese für das Ungewisse, Bedrohliche und das Geheimnisvolle steht. 
+-Die Farbe Lila wurde verwendet da sie oft als Farbe der Magie oder der höheren Mächte assoziiert wird. 
+-Um dem Spieler vermitteln zu können, dass es sich bei diesem Charakter um einen Antagonisten handelt, wurden diesem rotglühende Augen und ein hämischer Gesichtsausdruck verliehen. 
+-Der Antagonist trägt zudem einen Zauberer Hut, einen Umhang und einen Zauberstab, damit der Spieler unmissverständlich erkennen kann, dass dies ein Zauberer ist. 
+
+![z](https://user-images.githubusercontent.com/120484858/224126942-7ef67b51-968f-4e8e-b2d4-b24993a83337.png)
+![Z pal](https://user-images.githubusercontent.com/120484858/224126954-20e20f0f-4477-4d3b-a1da-6ed1b7b07cc2.png)
+
+
+### Environment-Design: 
+
+-Beim Design der Umgebung wurde sich hauptsächlich an das Design von der Cartoon Serie Hilda orientiert, als auch an den Cartoons Bee & Puppycat, Rick & Morty und Paranormal Park. 
+-Auch beim Design von Objekten wurden lediglich zwei verschiedene Farbtöne verwendet, falls das Objekt eine metallische Wirkung erzielen sollte, wurden drei verschiedene Farbtöne verwendet. 
+-Spezielle Effekte wie z.B. das Feuer oder der leuchtende Baum wurden zusätzlich durch Verwendung des “b) Airbrush Soft”-Pinsels und des “k) Blender basic”-Pinsels erstellt. 
+
+![df](https://user-images.githubusercontent.com/120484858/224127244-9644322f-35cb-4de7-af03-07da06cc0f50.png)
+
+### Environment Spellcaster: 
+
+-Da der Spieler sich mitten in der Nacht in einem düsteren Wald befindet, wurden die Farben in einem ähnlichen Farbton gehalten 
+-Das Tor, durch welches der Spieler muss, um weiterzukommen, wurde bewusst in einem anderen Farbton gehalten, damit sich dieses vom Rest der Umgebung abhebt. Des Weiteren ist dies das einzige Objekt in der Szene, welches mit einer Lichtquelle versehen ist, um das Objekt hervorzuheben.  
+-Der Spieler muss mit bestimmten Objekten in dieser Szene interagieren, um im Spiel weiterzukommen. Bis auf zwei sind alle dieser Objekte in einem sich abhebenden Farbton gestaltet, um dem Spieler die Suche nach diesen Objekten zu erleichtern. 
+
+![concept_scene_1](https://user-images.githubusercontent.com/120484858/224127480-c0f7d087-6882-44cd-947d-e7f987c90fcf.png)
+![key](https://user-images.githubusercontent.com/120484858/224127815-c9fde050-13f3-4453-a8dc-597402210e01.png)
+
+-In diesem Level befindet der Spieler sich in einem Observatorium, welches vom Mondschein erhellt wird, weswegen in dieser Szene die unterschiedlichen Farbtöne der Objekte zu erkennen sind. 
+-Da es in diesem Level für den Spieler erschwert werden soll, die benötigten Objekte zu identifizieren, wurden die vorhandenen Objekte mit verschiedenen Farben besehen. 
+
+![observatory scene 1 fire 2](https://user-images.githubusercontent.com/120484858/224127928-3c1fdeb3-66e0-4de1-9848-ec819ddab18b.png)
+![obser](https://user-images.githubusercontent.com/120484858/224127958-619fd644-21ef-4ad3-9e45-fe107e462372.png)
+
+-In diesem Level befindet der Spieler sich in einer unterirdischen Krypta, weswegen das Design des Raumes sehr dunkel gehalten wird 
+-Auch hier gibt es für den Spieler abgesehen von den leuchtenden Runen im Hintergrund keine Anzeichen, mit welchem Objekt er interagieren muss, jedoch gibt es deutlich weniger Objekte als in dem vorigen Level 
+
+![CONCEPT CRYPT 1](https://user-images.githubusercontent.com/120484858/224128056-2ec5c3ce-240e-407a-9d1e-67859e3803ff.png)
+![krypt](https://user-images.githubusercontent.com/120484858/224128084-85163147-3056-43fb-946f-a1f96ddc8d25.png)
+
+## 11.3. UI-Design
+
+-Das Design für Schaltflächen soll grobe Steinflächen abbilden, da im Spiel selbst auf verschiedenen Steinflächen wichtige Runen abgebildet sind. 
+-Um dem Spieler anzeigen zu können, welcher Schalter ausgewählt ist, werden die ausgewählten Flächen in einem helleren Farbton abgebildet bzw. Die nicht ausgewählten Flächen in einem ausgegrauten Farbton 
+-Die Schriftart soll etwas verspielt wirken und an einen Comic oder Cartoon erinnern 
+-Der Hintergrund ist abgedunkelt und weichgezeichnet, um den Spieler nicht unnötig von den Schaltflächen abzulenken 
+-Sämtliche Schaltflächen sind einzelne Bilddateien und müssen groß genug sein, um auch auf dem Smartphone komfortabel genutzt werden zu können 
+-Fenster (Inventar etc.) innerhalb des Spiels sollten minimal gehalten sein, geschlossen werden können sowie so wenig wie möglich vom Bildschirm verdecken. 
+
+![2 CONCEPT START SCREEN](https://user-images.githubusercontent.com/120484858/224128495-0886f680-e986-465f-a321-08a4c11b1b46.png)
+![3 CONCEPT OPTIONS SCREEN](https://user-images.githubusercontent.com/120484858/224128540-3172c8c7-561f-426d-9cd7-6c09b17df478.png)
+![4 CONCEPT LESSON SELECTION](https://user-images.githubusercontent.com/120484858/224128573-2d7f525f-96ea-4ddc-bcf3-04f1ea048ae3.png)
+![UI 1](https://user-images.githubusercontent.com/120484858/224128770-1d232624-2cc1-41c8-a349-1858ca8d0f09.png)
+
+-Bei Ingame-UI sind ebenfalls viele der UI-Elemente als Steintafel designt, auch ist die Abdunklung von nicht ausgewählten Flächen vorhanden 
+-Kleine Icons zum wegklicken sind vorhanden 
+
+![6 CONCEPT TEXTBOX INTERACTION](https://user-images.githubusercontent.com/120484858/224129073-ee0047d0-3bf0-4dd8-a93e-749c0f77d78a.png)
+![UI 2](https://user-images.githubusercontent.com/120484858/224129010-d1d56240-6e5b-4e6c-b284-481c5ccd34f3.png)
+
+-Das Design des Rucksacks und des Zauberbuches sind farblich an das Design der jeweiligen Icons angepasst 
+-Auch hier werden pro Objekt nicht mehr als drei verschiedene Farbtöne verwendet 
+
+![7 INVENTAR CONCEPT](https://user-images.githubusercontent.com/120484858/224129366-11be0179-d6b4-4b8d-af59-ed36bec9223d.png)
+![3](https://user-images.githubusercontent.com/120484858/224129415-1f80c7e9-5c5d-4045-ab57-07c21be5c587.png)
+![8 CONCEPT AGIC BOOK](https://user-images.githubusercontent.com/120484858/224129462-afc9e351-c8ba-4bf7-92eb-edac6a26a491.png)
+![4](https://user-images.githubusercontent.com/120484858/224129493-b49520ef-4291-4941-bbbf-6c1fc27b5b7e.png)
+
 
 Das ausgearbeitete UI-Konzept ist unter folgendem Link zu finden: https://jamboard.google.com/d/1STjWkmlEiQu4yusZ1pYeXjLtZJeIQvP0Hhl7KDo7XMY/viewer
-    
-# 13. Assets
-_Verfasst und erstellt von Tim Rantzau._
 
 Die vollständige Asset-Liste ist unter folgendem Link zu finden: https://docs.google.com/spreadsheets/d/1q4rBCkYniMvC7l8lqF0fE-KWo3XZAanHTmsTWL78fOM/edit#gid=0
 
-Liste wird von den Bereichen Game Design/Art/Code aktuell gehalten und gepflegt. Hier werden benötigte Assets, Verantwortliche und Deadlines eingetragen.
-
-## 13.1. 2D-Art
-### 13.1.1. Player-Character
-![grafik](https://user-images.githubusercontent.com/79582412/215072901-2066a52c-cfc1-4784-ad56-388b88a034b1.png)
-
-Idle-Pose Female
-
-![grafik](https://user-images.githubusercontent.com/79582412/215073183-1fd402e8-2501-444f-8d96-2f325c383c1c.png)
-
-Idle-Pose Male
-
-### 13.1.2. Assets Level-Key
-![grafik](https://user-images.githubusercontent.com/79582412/215074964-02dca6de-4fa7-4864-bf22-58bb1aee3438.png)
-
-Interactable Shovel
-
-![grafik](https://user-images.githubusercontent.com/79582412/215075163-939dad18-a386-483c-b698-f2f801615bc3.png)
-
-Interactable Soil
-
-![grafik](https://user-images.githubusercontent.com/79582412/215075320-a995d8dc-eccc-42ce-9fab-daa3594318e7.png)
-
-Interactable Stone
-
-![grafik](https://user-images.githubusercontent.com/79582412/215075476-821cc8ec-d489-4866-a915-2b02fb10ef98.png)
-
-Interactable Door open
-
-![grafik](https://user-images.githubusercontent.com/79582412/215075782-26310d1a-06c3-4894-85d0-fadc897f3650.png)
-
-Interactable Door closed
-
-![grafik](https://user-images.githubusercontent.com/79582412/215073739-589371ad-b891-4a18-ba2d-a587495696b4.png)
-
-Key-Item
-
-![grafik](https://user-images.githubusercontent.com/79582412/215073811-dbf28041-afd1-45fa-89a1-5b950f571114.png)
-
-Foreground Level-Key
-
-![grafik](https://user-images.githubusercontent.com/79582412/215074172-aeef0dc9-a4b0-4a0c-8553-501daddd03ce.png)
-
-Background 1 Level-Key 
-
-![grafik](https://user-images.githubusercontent.com/79582412/215074389-99fc7208-0100-437e-a9b6-ec3da8e4a603.png)
-
-Background 2 Level-Key
-
-![grafik](https://user-images.githubusercontent.com/79582412/215074471-e82f4ce8-b02e-48b6-aef4-2832b4e12bdd.png)
-
-Background 3 Level-Key
-
-![grafik](https://user-images.githubusercontent.com/79582412/215074664-5dfa534b-e7dc-4437-adba-5bb368ef6692.png)
-
-Background 4 Level-Key
-
-![grafik](https://user-images.githubusercontent.com/79582412/215074768-72284ff2-312c-46d4-9153-1cc5a6f52de8.png)
-
-Background 5 Level-Key
 
 ## 13.2. Sound
 ### 13.2.1. Sprachausgabe
