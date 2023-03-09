@@ -48,9 +48,9 @@
 
 ![grafik](https://user-images.githubusercontent.com/79582412/214810042-ef5ca6bf-e434-469c-b0f8-881be20d511c.png)
 
-* **Photoshop** – Erstellung von Texturen und Grafiken 
+* **Krita** – Erstellung von Texturen und Grafiken 
 
-![grafik](https://user-images.githubusercontent.com/79582412/214810435-48b6e8d7-4d6c-4135-8e68-943bbb60513b.png)
+![krita](https://user-images.githubusercontent.com/120484858/224135319-c96a8ea4-024d-49ed-b04f-f6f0d4ac5be4.png)
 
 * **Spine** – Animation der 2D-Grafiken
 * **Discord** - Kommunikation innerhalb des Teams
