@@ -10,7 +10,11 @@ Neben allgemeinen Informationen wie Titel, Beschreibung und Sprite definieren In
 Interactables implementieren benötigte Components selbstständig. Jedem Interactable wird automatisch ein Button mit entsprechender Funktion hinzugefügt. Außerdem werden Collider bei der Initialisierung eigenständig auf die Maße des Sprites angepasst.
 
 # Vocabulary System
-Das Vocabulary System `Vocabulary.cs` wird von verschiedenen Game Mechanics als zentrale Schnittstelle für den Zugriff auf das Vokabelverzeichnis genutzt. Das Vokabelverzeichnis `levels` kann in der Start-Szene über den Inspector bearbeitet werden. Dabei wird für jedes Level eine neue Liste des Typs `Word` angelegt. `Word` wird in `Vocabulary.cs` als Struct definiert und enthält die englische und deutsche Version des Worts als String sowie ein Sprite zur Darstellung. Die Methode `Translate(string word)` kann genutzt werden um Wörter aus dem Verzeichnis zu übersetzen. Das Vokabel-System wird beispielsweise durch den Ingame-Vokabeltest genutzt, um zufällige Antwortmöglichkeiten zu generieren. Auch das Magic Book bezieht die angezeigten Wörter aus dem Vokabelverzeichnis. Der eigenständige Vokabeltrainer von Cristina wurde nachträglich angepasst, um ebenfalls das Vocabulary System zu nutzen.
+Das Vocabulary System `Vocabulary.cs` wird von verschiedenen Game Mechanics als zentrale Schnittstelle für den Zugriff auf das Vokabelverzeichnis genutzt. Das Vokabelverzeichnis `levels` enthält die Vokabeln der jeweiligen Levels und kann in der Start-Szene über den Inspector bearbeitet werden.
+
+Dabei wird für jedes Level eine neue Liste des Typs `Word` angelegt. `Word` wird in `Vocabulary.cs` als Struct definiert und enthält die englische und deutsche Version des Worts als String sowie ein Sprite zur Darstellung. Die Methode `Translate(string word)` kann genutzt werden um Wörter aus dem Verzeichnis zu übersetzen.
+
+Das Vokabel-System wird beispielsweise durch den Ingame-Vokabeltest genutzt, um zufällige Antwortmöglichkeiten zu generieren. Auch das Magic Book bezieht die angezeigten Wörter aus dem Vokabelverzeichnis. Der eigenständige Vokabeltrainer von Cristina wurde nachträglich angepasst, um ebenfalls das Vocabulary System zu nutzen.
 
 # Scene Manager
 Der Scene Manager `Manager.cs` ist für die Weiterleitung von Szene zu Szene und das Speichern des Spielstandes zuständig.
