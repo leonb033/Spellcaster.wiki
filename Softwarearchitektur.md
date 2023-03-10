@@ -22,6 +22,8 @@ Das GameObject des Scene Managers wird in der Start-Szene initialisiert und blei
 
 Der Scene Manager kann beispielsweise mit der Methode `LoadNextScene()` in die nachfolgende Szenen wechseln. Dadurch kann an einer zentralen Schnittstelle der Szennenwechsel kontrolliert werden. Über die beim Szenenwechsel mit `LoadScene(...)` automatisch angelegte Scene History kann nachvollzogen werden, wie der Spielende zur aktuellen Szene gelangt ist und wohin weitergeleitet werden soll.
 
+Auch das automatische Speichern beim erfolgreichen Abschließen eines Levels wird vom Scene Manager übernommen.
+
 # Window System
 Das Window System ist eine abstrakte Klasse, von der alle Ingame-Menüs ableiten. Somit verfügt jedes Fenster über die Methoden `Open()`, `Close()` & `Toggle()`.
 
