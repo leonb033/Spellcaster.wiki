@@ -18,7 +18,9 @@ Das Vokabel-System wird beispielsweise durch den Ingame-Vokabeltest genutzt, um 
 
 # Scene Manager
 Der Scene Manager `Manager.cs` ist für die Weiterleitung von Szene zu Szene und das Speichern des Spielstandes zuständig.
-Das GameObject des Scene Managers wird in der Start-Szene initialisiert und bleibt auch nach dem Szenenwechsel erhalten.
+Das GameObject des Scene Managers wird in der Start-Szene initialisiert und bleibt auch nach dem Szenenwechsel erhalten, sodass in allen Szenen jederzeit auf die Funktionen des Scene Managers zugegiffen werden kann.
+
+Der Scene Manager kann beispielsweise mit der Methode `LoadNextScene()` in die nachfolgende Szenen wechseln. Dadurch kann an einer zentralen Schnittstelle der Szennenwechsel kontrolliert werden. Über die beim Szenenwechsel mit `LoadScene(...)` automatisch angelegte Scene History kann nachvollzogen werden, wie der Spielende zur aktuellen Szene gelangt ist und wohin weitergeleitet werden soll.
 
 # Window System
 Das Window System ist eine abstrakte Klasse, von der alle Ingame-Menüs ableiten. Somit verfügt jedes Fenster über die Methoden `Open()`, `Close()` & `Toggle()`.
