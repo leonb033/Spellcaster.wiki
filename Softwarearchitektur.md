@@ -36,3 +36,10 @@ Das Window System ist eine abstrakte Klasse, von der alle Ingame-Menüs ableiten
 ## Enchantment Menu
 
 ## Vocabulary Test
+_Verfasst von Cristina Nichita._
+
+Die Softwarearchitektur des Vokabeltests besteht aus mehreren Skripten, die für verschiedene Aufgaben zuständig sind. Das "VocabularyMenu-Script" ist für die Zuweisung der Lektionen an die Buttons verantwortlich. Das "Vocabulary-Script" erstellt die Wörter und Bilder des Quizes und weist jeder Lektion einen Index zu. Die Erstellung des Quizes erfolgt durch die manuelle Eingabe im Inspector des Vocabulary Managers.
+
+Es wurden verschiedene technische Aspekte im Vokabeltest integriert. Ein RoundCounter zählt jede beantwortete Frage, bis der Spieler zur letzten Frage gelangt. Ein Skip- und Beenden-Button ermöglicht es dem Spieler, die aktuelle Frage zu überspringen oder das Quiz vorzeitig zu beenden. Um Spamming zu verhindern, werden alle Buttons nach dem Klicken für eine Sekunde deaktiviert und nach jeder neu erstellten Frage wieder aktiviert.
+
+Wenn eine Frage richtig beantwortet wird, leuchtet der Button mit einer Verzögerung von einer Sekunde grün, bei einer falschen Antwort leuchtet er rot. Es werden auch Popup-Texte angezeigt, die im Inspector zugewiesen und im Skript gesteuert werden. Jede eingegebene Antwort hat ihren eigenen Counter, um am Ende des Quizes die Anzahl der gesammelten Punkte zu berechnen und zu entscheiden, ob der Spieler das Quiz geschafft hat oder es wiederholen muss. Wenn der Spieler 80% der Fragen richtig beantwortet, darf er zum nächsten Level wechseln, ansonsten ist er gezwungen den Test zu wiederholen.
