@@ -10,6 +10,7 @@ Neben allgemeinen Informationen wie Titel, Beschreibung und Sprite definieren In
 Interactables implementieren benötigte Components selbstständig. Jedem Interactable wird automatisch ein Button mit entsprechender Funktion hinzugefügt. Außerdem werden Collider bei der Initialisierung eigenständig auf die Maße des Sprites angepasst.
 
 # Vocabulary System
+Das Vocabulary System `Vocabulary.cs` wird von verschiedenen Game Mechanics als zentrale Schnittstelle für den Zugriff auf das Vokabelverzeichnis genutzt. Das Vokabelverzeichnis ist eine Liste des Typs `Word`. `Word` wird in `Vocabulary.cs` als Struct definiert und enthält die englische und deutsche Version des Worts als String sowie ein Sprite zur Darstellung.
 
 # Scene Manager
 Der Scene Manager `Manager.cs` ist für die Weiterleitung von Szene zu Szene und das Speichern des Spielstandes zuständig.
