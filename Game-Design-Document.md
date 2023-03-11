@@ -58,6 +58,7 @@
 # 5. Wichtige Links und Dokumente 
 * Meeting-Dokumentation: https://srhk-my.sharepoint.com/:w:/g/personal/11015216_stud_hochschule-heidelberg_de/EfepTIUwWAVCug-5pGbu8jQBcERwkpap0veH7-H6HK2jiA?e=7Dk72W
 * Pitch-Präsentation: https://srhk-my.sharepoint.com/:p:/g/personal/11015618_stud_hochschule-heidelberg_de/EdQktlrdAKJDgeCT8bW-H9kBzjWJcyKKWi1PVEeT-X0BoA?e=njXo5p
+* itch.io-Projektseite: https://rollingtr.itch.io/spellcaster
 
 # 6. Vision 
 ## 6.1. Spielidee 
